@@ -1,250 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="index, follow">
-<title id="pageTitle">Ideas | Compositions</title>
-<meta name="description" id="pageDescription" content="Original thinking from Compositions.">
-<link rel="canonical" id="pageCanonical" href="https://compositionsadvisory.com/post.html">
-<meta property="og:title" id="ogTitle" content="Ideas | Compositions">
-<meta property="og:description" id="ogDescription" content="Original thinking from Compositions.">
-<meta property="og:image" content="https://compositionsadvisory.com/assets/og-image.png">
-<meta property="og:url" id="ogUrl" content="https://compositionsadvisory.com/post.html">
-<meta property="og:type" content="article">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Essay | Compositions</title>
+<meta name="description" content="An essay from Compositions on leadership and communication.">
+<meta name="author" content="Dana Middleton">
+<link rel="canonical" href="https://compositionsadvisory.com/post">
+<meta name="theme-color" content="#272727">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Compositions">
+<meta property="og:title" content="Essay | Compositions">
+<meta property="og:description" content="An essay from Compositions on leadership and communication.">
+<meta property="og:url" content="https://compositionsadvisory.com/post">
+<meta property="og:image" content="https://compositionsadvisory.com/assets/og/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Compositions. Helping Organizations Communicate Through Complexity.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" href="/assets/logo-square-color.png">
-<link rel="apple-touch-icon" href="/assets/logo-square-color.png">
+<meta name="twitter:title" content="Essay | Compositions">
+<meta name="twitter:description" content="An essay from Compositions on leadership and communication.">
+<meta name="twitter:image" content="https://compositionsadvisory.com/assets/og/og-default.png">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
-
-<style>
-.post-hero { padding: 148px 32px 64px; background: var(--charcoal); }
-.post-hero .breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 24px; }
-.post-hero .breadcrumb a { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5); }
-.post-hero .breadcrumb a:hover { color: var(--teal-light); }
-.post-hero .breadcrumb span { color: rgba(255,255,255,0.25); font-size: 0.72rem; }
-.post-hero .category-tag { display: inline-block; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-light); border: 1px solid rgba(163,210,216,0.35); padding: 6px 12px; margin-bottom: 20px; }
-.post-hero h1 { font-size: clamp(1.7rem, 3.6vw, 2.6rem); color: var(--white); line-height: 1.25; max-width: 800px; }
-.post-hero .post-meta { display: flex; align-items: center; gap: 24px; margin-top: 22px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.1); }
-.post-hero .post-meta span { font-size: 0.8rem; color: rgba(255,255,255,0.45); }
-.post-hero .post-meta .read-time { color: var(--teal-light); font-weight: 600; }
-.post-body { padding: 64px 32px 96px; background: var(--white); }
-.post-content { max-width: 720px; margin: 0 auto; }
-.post-content p { font-size: 1.04rem; line-height: 1.85; color: var(--text); margin-bottom: 1.6em; }
-.post-content h2 { font-size: 1.4rem; color: var(--charcoal); margin-top: 2.2em; margin-bottom: 0.6em; font-weight: 600; line-height: 1.3; }
-.post-content h3 { font-size: 1.15rem; color: var(--charcoal); margin-top: 1.8em; margin-bottom: 0.5em; font-weight: 600; }
-.post-content h4 { font-size: 0.95rem; color: var(--charcoal); margin-top: 1.5em; margin-bottom: 0.4em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; font-family: var(--font-display); }
-.post-content ul, .post-content ol { margin-bottom: 1.6em; padding-left: 1.4em; list-style: disc; }
-.post-content li { font-size: 1.04rem; line-height: 1.8; color: var(--text); margin-bottom: 0.4em; }
-.post-content blockquote { border-left: 3px solid var(--teal); margin: 2em 0; padding: 18px 22px; background: var(--off-white); }
-.post-content blockquote p { font-size: 1.05rem; font-style: italic; color: var(--charcoal); margin-bottom: 0; line-height: 1.7; }
-.post-content strong { font-weight: 600; color: var(--charcoal); }
-.post-content hr { border: none; border-top: 1px solid var(--border); margin: 2.2em 0; }
-.post-content a { color: var(--teal-dark); text-decoration: underline; text-underline-offset: 3px; }
-.post-content code { font-family: monospace; background: var(--off-white); padding: 2px 6px; font-size: 0.9em; }
-.pull-quote { border-left: none !important; background: var(--charcoal) !important; padding: 30px 36px !important; margin: 2.2em 0 !important; }
-.pull-quote p { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem !important; font-style: normal !important; color: var(--white) !important; line-height: 1.45; margin-bottom: 0; }
-.post-footer { max-width: 720px; margin: 44px auto 0; padding-top: 36px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
-.post-footer .back-link { font-weight: 600; font-size: 0.85rem; color: var(--teal-dark); }
-.post-footer .share-label { font-size: 0.8rem; color: var(--text-sec); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
-.post-error { max-width: 720px; margin: 0 auto; padding: 70px 0; text-align: center; }
-.post-error h2 { font-size: 1.3rem; color: var(--charcoal); margin-bottom: 12px; }
-.post-error p { color: var(--text-sec); line-height: 1.6; margin-bottom: 26px; }
-.skeleton-hero { padding: 148px 32px 64px; background: var(--charcoal); }
-.skeleton-line { height: 14px; background: rgba(255,255,255,0.08); margin-bottom: 12px; animation: shimmer 1.4s infinite; }
-.skeleton-line.title { height: 36px; width: 78%; margin-bottom: 8px; }
-.skeleton-line.title2 { height: 36px; width: 52%; }
-.skeleton-line.short { width: 22%; }
-@keyframes shimmer { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.8; } }
-@media (max-width: 768px) { .post-hero { padding: 128px 20px 48px; } .post-body { padding: 48px 20px 72px; } .post-footer { flex-direction: column; align-items: flex-start; } .pull-quote { padding: 22px !important; } }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;600&family=Poppins:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Compositions", "description": "A Strategic Communications Firm. Helping Organizations Communicate Through Complexity.", "url": "https://compositionsadvisory.com", "logo": "https://compositionsadvisory.com/assets/brand/icon-512.png", "email": "dana@compositionsadvisory.com", "areaServed": "Worldwide", "sameAs": ["https://www.linkedin.com/in/danamiddletonkc"]}</script>
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav solid" id="siteNav" aria-label="Primary">
-  <a href="/" class="logo-mark" aria-label="Compositions home">
-    <img src="/assets/Compositions-Off-White-Horizontal.png" alt="Compositions" class="logo-on-dark">
-    <img src="/assets/Compositions-Accent-Horizontal.png" alt="Compositions" class="logo-on-light">
-  </a>
-  <div class="nav-links">
-    <a href="/work/" class="nav-link">Work</a>
-    <a href="/believability/" class="nav-link">Believability</a>
-    <a href="/ideas/" class="nav-link active" aria-current="page">Ideas</a>
-    <a href="/about/" class="nav-link">About</a>
-    <a href="/say-do-check/" class="nav-link">Say/Do Check</a>
-    <a href="/#start" class="btn btn-teal nav-cta">Book a Consult</a>
+<body class="light-top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div><header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="index.html" aria-label="Compositions home">
+      <img class="lg-l" src="assets/brand/logo-h-offwhite.svg" alt="Compositions" width="1279" height="138">
+      <img class="lg-d" src="assets/brand/logo-h-graphite.svg" alt="Compositions" width="1279" height="138">
+    </a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav id="nav" aria-label="Main"><a href="services.html">How We Help</a><a href="leaders.html">Leaders & Managers</a><a href="work.html">Work</a><a href="ideas.html" aria-current="page">Ideas</a><a href="about.html">About</a><a class="btn" href="contact.html">Start a conversation</a></nav>
   </div>
-  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
-</nav>
-
-<div class="mobile-menu" id="mobileMenu">
-  <a href="/work/">Work</a>
-  <a href="/believability/">Believability</a>
-  <a href="/ideas/">Ideas</a>
-  <a href="/about/">About</a>
-  <a href="/say-do-check/">Say/Do Check</a>
-  <a href="/#start">Book a Consult</a>
-</div>
-
-<div id="postContainer"></div>
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div>
-        <a href="/" class="footer-brand" aria-label="Compositions home">
-          <img src="/assets/Compositions-Off-White-Horizontal.png" alt="Compositions">
-        </a>
-        <p class="footer-sign">Words. Made True.</p>
-        <p class="footer-tag">A Strategic Communications Firm for consequential organizational commitments.</p>
-      </div>
-      <div class="footer-cols">
-        <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="/work/">Work</a></li>
-            <li><a href="/believability/">Believability</a></li>
-            <li><a href="/ideas/">Ideas</a></li>
-            <li><a href="/about/">About</a></li>
-            <li><a href="/say-do-check/">Say/Do Check</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Connect</h4>
-          <ul>
-            <li><a href="/#start">Book a Consult</a></li>
-            <li><a href="/portfolio-request/">Request Dana's portfolio</a></li>
-            <li><a href="https://www.linkedin.com/in/danamiddletonkc/" target="_blank" rel="noopener">LinkedIn</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="/privacy/">Privacy</a></li>
-            <li><a href="/terms/">Terms</a></li>
-            <li><a href="/disclaimer/">Disclaimer</a></li>
-            <li><a href="/accessibility/">Accessibility</a></li>
-          </ul>
-        </div>
-      </div>
+</header>
+<main id="main"><div id="post"><section class="post-hero"><div class="wrap"><span class="label">Ideas</span><h1>Loading the essay</h1></div></section></div><div class="pre-invite" aria-hidden="true"><img data-px="0.1" src="assets/img/before-the-room-1600.webp" srcset="assets/img/before-the-room-800.webp 800w, assets/img/before-the-room-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>
+<section class="invite pad " aria-labelledby="inv-h">
+  <div class="wrap grid">
+    <div class="t">
+      <span class="label rise">Where to begin</span>
+      <h2 id="inv-h" class="h2 lines"><span class="ln"><span>Start with a conversation.</span></span></h2>
+      <p class="note rise d1">You don't need to have the problem fully defined or know which service you need. Tell us what's happening, and we'll work out a useful place to begin together.</p>
+      <div class="btns rise d2"><a class="btn" href="contact.html">Start a conversation <svg class="ar" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M0 6h14M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
     </div>
-    <div class="footer-bottom">
-      <span>Compositions | Strategic Communications Firm</span>
-      <span>&copy; 2026 Compositions. All rights reserved.</span>
+    <div class="ways">
+      <a class="way rise" href="contact.html?start=clarity"><span class="label">For an important message or decision</span><h3>Message &amp; Decision Clarity Session</h3><p>Work through what needs to be said, what people need to understand and what questions still need answers.</p></a>
+      <a class="way rise d1" href="contact.html?start=review"><span class="label">For a clear view of what's working</span><h3>Communications Review</h3><p>Understand how well your communications are working, who may be missed and what to improve first.</p></a>
     </div>
   </div>
-</footer>
-
-<button class="back-to-top" id="backToTop" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<script src="/assets/site.js"></script>
-
+</section>
+</main>
 <script>
-function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-
-/* Markdown parser (unchanged from the proven Decap-integration pattern) */
-function parseMarkdown(md) {
-  var html = md
-    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-    .replace(/\*\*\*(.+?)\*\*\*/g, '<strong><em>$1</em></strong>')
-    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-    .replace(/\*(.+?)\*/g, '<em>$1</em>')
-    .replace(/^#### (.+)$/gm, '<h4>$1</h4>')
-    .replace(/^### (.+)$/gm, '<h3>$1</h3>')
-    .replace(/^## (.+)$/gm, '<h2>$1</h2>')
-    .replace(/^---$/gm, '<hr>')
-    .replace(/^&gt; (.+)$/gm, '<blockquote class="pull-quote"><p>$1</p></blockquote>')
-    .replace(/^\- (.+)$/gm, '<li>$1</li>')
-    .replace(/^\d+\. (.+)$/gm, '<li>$1</li>')
-    .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
-    .replace(/`(.+?)`/g, '<code>$1</code>');
-  html = html.replace(/(<li>.*<\/li>\n?)+/g, function (m) { return '<ul>' + m + '</ul>'; });
-  var lines = html.split('\n');
-  var blocked = ['<h2', '<h3', '<h4', '<ul', '<li', '<blockquote', '<hr', '</ul'];
-  var result = [], buf = [];
-  lines.forEach(function (line) {
-    var t = line.trim();
-    if (!t) { if (buf.length) { result.push('<p>' + buf.join(' ') + '</p>'); buf = []; } }
-    else if (blocked.some(function (tag) { return t.indexOf(tag) === 0; })) { if (buf.length) { result.push('<p>' + buf.join(' ') + '</p>'); buf = []; } result.push(t); }
-    else { buf.push(t); }
-  });
-  if (buf.length) result.push('<p>' + buf.join(' ') + '</p>');
-  return result.join('\n');
-}
-
-function parseFrontmatter(text) {
-  var m = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  if (!m) return { body: text, meta: {} };
-  var meta = {};
-  m[1].split(/\r?\n/).forEach(function (line) {
-    var sep = line.indexOf(':');
-    if (sep === -1) return;
-    meta[line.slice(0, sep).trim()] = line.slice(sep + 1).trim().replace(/^["']|["']$/g, '');
-  });
-  return { meta: meta, body: text.slice(m[0].length).trim() };
-}
-
-function formatDate(d) {
-  if (!d) return '';
-  try { return new Date(d).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { return ''; }
-}
-
-function renderError(message) {
-  document.getElementById('postContainer').innerHTML =
-    '<section style="padding:148px 32px 96px;background:var(--white);"><div class="post-error"><h2>Post not found</h2><p>' + esc(message) + '</p><a href="/ideas/" class="btn btn-teal">&larr; Back to Ideas</a></div></section>';
-}
-
-function renderPost(meta, bodyHtml) {
-  var title = meta.title || 'Untitled';
-  var category = meta.category || 'Ideas';
-  var slug = (meta.categorySlug || category).toLowerCase().replace(/[^a-z0-9]+/g, '-');
-  var date = formatDate(meta.date);
-  var readtime = meta.readtime || '';
-  var url = window.location.href;
-  document.getElementById('pageTitle').textContent = title + ' | Compositions';
-  document.getElementById('pageDescription').setAttribute('content', meta.summary || '');
-  document.getElementById('pageCanonical').setAttribute('href', url);
-  document.getElementById('ogTitle').setAttribute('content', title + ' | Compositions');
-  document.getElementById('ogDescription').setAttribute('content', meta.summary || '');
-  document.getElementById('ogUrl').setAttribute('content', url);
-  document.getElementById('postContainer').innerHTML =
-    '<section class="post-hero"><div class="wrap reveal visible">' +
-      '<div class="breadcrumb"><a href="/ideas/">Ideas</a><span>/</span><a href="/ideas/?filter=' + encodeURIComponent(category) + '">' + esc(category) + '</a></div>' +
-      '<span class="category-tag">' + esc(category) + '</span>' +
-      '<h1>' + esc(title) + '</h1>' +
-      '<div class="post-meta">' + (date ? '<span>' + esc(date) + '</span>' : '') + (readtime ? '<span class="read-time">' + esc(readtime) + '</span>' : '') + '</div>' +
-    '</div></section>' +
-    '<section class="post-body"><div class="post-content">' + bodyHtml + '</div>' +
-      '<div class="post-footer"><a href="/ideas/" class="back-link">&larr; Back to Ideas</a>' +
-      '<span class="share-label">Share on <a href="https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url) + '" target="_blank" rel="noopener" style="color:var(--teal-dark);margin-left:8px;font-weight:600;">LinkedIn &rarr;</a></span></div>' +
-    '</section>' +
-    '<section class="bg-charcoal cta-band"><div class="wrap">' +
-      '<p class="eyebrow on-dark center">Book a Consult</p>' +
-      '<h2>Seeing your own situation in this?</h2>' +
-      '<div class="cta-row"><a href="/#start" class="btn btn-teal">Book a Consult</a><a href="/say-do-check/" class="btn btn-ghost">Take the Say/Do Check</a></div>' +
-    '</div></section>';
-}
-
-async function loadPost() {
-  var slug = new URLSearchParams(window.location.search).get('slug');
-  if (!slug || !/^[A-Za-z0-9._-]+$/.test(slug)) { renderError('No post was specified.'); return; }
-  document.getElementById('postContainer').innerHTML =
-    '<div class="skeleton-hero"><div class="wrap"><div class="skeleton-line short" style="margin-bottom:24px;"></div><div class="skeleton-line title"></div><div class="skeleton-line title2"></div></div></div>';
-  var RAW = 'https://raw.githubusercontent.com/dana788/compositions-site/main/_posts/' + slug + '.md';
-  try {
-    var res = await fetch(RAW);
-    if (!res.ok) throw new Error('Post file not found.');
-    var parsed = parseFrontmatter(await res.text());
-    renderPost(parsed.meta, parseMarkdown(parsed.body));
-  } catch (err) {
-    renderError('This post could not be loaded. It may not be published yet, or the link may be out of date.');
-    console.error('Post load error:', err);
+{
+  const root = document.getElementById('post');
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" rel="noopener">$1</a>');
+  const md = (t) => t.trim().split(/\n{2,}/).map((b) => {
+    if (/^### /.test(b)) return '<h3>' + inline(b.slice(4)) + '</h3>';
+    if (/^## /.test(b)) return '<h2>' + inline(b.slice(3)) + '</h2>';
+    if (/^> /.test(b)) return '<blockquote>' + inline(b.replace(/^> ?/gm, '')) + '</blockquote>';
+    if (/^[-*] /.test(b)) return '<ul>' + b.split(/\n/).map((l) => '<li>' + inline(l.replace(/^[-*] /, '')) + '</li>').join('') + '</ul>';
+    if (/^\d+\. /.test(b)) return '<ol>' + b.split(/\n/).map((l) => '<li>' + inline(l.replace(/^\d+\. /, '')) + '</li>').join('') + '</ol>';
+    return '<p>' + inline(b.replace(/\n/g, ' ')) + '</p>';
+  }).join('');
+  const slug = new URLSearchParams(location.search).get('slug') || '';
+  const fail = () => { root.innerHTML = '<section class="post-hero"><div class="wrap"><span class="label">Ideas</span><h1>This essay could not be found.</h1><p class="post-meta"><a class="tl" href="ideas.html">Back to Ideas</a></p></div></section>'; };
+  if (!/^[A-Za-z0-9._-]+$/.test(slug)) { fail(); } else {
+    fetch('https://raw.githubusercontent.com/dana788/compositions-site/main/_posts/' + slug + '.md').then((r) => { if (!r.ok) throw 0; return r.text(); }).then((t) => {
+      const m = t.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+      const meta = {}; let k = null;
+      (m ? m[1] : '').split(/\r?\n/).forEach((l) => { const i = l.indexOf(':'); if (i > 0 && /^[A-Za-z_]+$/.test(l.slice(0, i))) { k = l.slice(0, i); meta[k] = l.slice(i + 1).trim().replace(/^["']|["']$/g, ''); } else if (k && /^\s+/.test(l)) { meta[k] += ' ' + l.trim(); } });
+      const d = meta.date ? new Date(meta.date) : null;
+      document.title = (meta.title || 'Essay') + ' | Compositions';
+      const share = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(location.href);
+      root.innerHTML = '<section class="post-hero"><div class="wrap"><span class="label">' + esc(meta.category || 'Essay') + '</span><h1>' + esc(meta.title || '') + '</h1><p class="post-meta">Dana Middleton' + (d ? ' &middot; ' + d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : '') + (meta.readtime ? ' &middot; ' + esc(meta.readtime) : '') + '</p></div></section><article class="prose">' + md(m ? m[2] : t) + '<p style="margin-top:56px"><a class="tl" href="' + share + '" rel="noopener">Share on LinkedIn</a></p></article>';
+    }).catch(fail);
   }
 }
-loadPost();
 </script>
+<footer class="ft">
+  <div class="wrap">
+    <div class="g">
+      <div class="brand">
+        <img src="assets/brand/logo-h-offwhite.svg" alt="Compositions" width="1279" height="138" loading="lazy">
+        <p class="desc">A Strategic Communications Firm</p>
+        <p class="pos">Helping Organizations Communicate Through Complexity</p>
+      </div>
+      <div class="cols">
+        <div><h4>Explore</h4><ul><li><a href="services.html">How We Help</a></li><li><a href="leaders.html">Leaders & Managers</a></li><li><a href="work.html">Work</a></li><li><a href="ideas.html">Ideas</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div><h4>Connect</h4><ul><li><a href="contact.html">Start a Conversation</a></li><li><a href="contact.html?start=portfolio">Request the Portfolio</a></li><li><a href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">LinkedIn</a></li><li><a href="mailto:dana@compositionsadvisory.com">Email</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="accessibility.html">Accessibility</a></li></ul></div>
+      </div>
+    </div>
+    <div class="base"><span>&copy; 2027 Compositions. All rights reserved.</span><span>Compositions, A Strategic Communications Firm</span></div>
+  </div>
+</footer>
+<button class="totop" aria-label="Back to top"><svg width="14" height="16" viewBox="0 0 14 16" fill="none" aria-hidden="true"><path d="M7 15V2M1 7l6-6 6 6" stroke="currentColor" stroke-width="1.5"/></svg></button>
+<script src="assets/site.js"></script>
 </body>
 </html>

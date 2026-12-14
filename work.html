@@ -1,562 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="index, follow">
-<title>Work | Compositions</title>
-<meta name="description" content="Seven ways to work with Compositions, from a single Consult to a Communications Architecture Sprint, a manager toolkit, and reviews of communications, commitments, and claims.">
-<link rel="canonical" href="https://compositionsadvisory.com/work/">
-<meta property="og:title" content="Work | Compositions">
-<meta property="og:description" content="Seven ways to work with Compositions, from a single Consult to a Communications Architecture Sprint, a manager toolkit, and reviews of communications, commitments, and claims.">
-<meta property="og:image" content="https://compositionsadvisory.com/assets/og-image.png">
-<meta property="og:url" content="https://compositionsadvisory.com/work/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategic Communications Case Studies | Compositions</title>
+<meta name="description" content="A portfolio of selected strategic communications work and the core capabilities of Compositions: executive communications, employee communications, change, brand, culture and leadership development.">
+<meta name="author" content="Dana Middleton">
+<link rel="canonical" href="https://compositionsadvisory.com/work">
+<meta name="theme-color" content="#272727">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Compositions">
+<meta property="og:title" content="Strategic Communications Case Studies | Compositions">
+<meta property="og:description" content="A portfolio of selected strategic communications work and the core capabilities of Compositions: executive communications, employee communications, change, brand, culture and leadership development.">
+<meta property="og:url" content="https://compositionsadvisory.com/work">
+<meta property="og:image" content="https://compositionsadvisory.com/assets/og/og-work.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Compositions. Helping Organizations Communicate Through Complexity.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" href="/assets/logo-square-color.png">
-<link rel="apple-touch-icon" href="/assets/logo-square-color.png">
+<meta name="twitter:title" content="Strategic Communications Case Studies | Compositions">
+<meta name="twitter:description" content="A portfolio of selected strategic communications work and the core capabilities of Compositions: executive communications, employee communications, change, brand, culture and leadership development.">
+<meta name="twitter:image" content="https://compositionsadvisory.com/assets/og/og-work.png">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
-
-<style>
-.route-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: var(--border); border: 1px solid var(--border); }
-.route-card { background: var(--white); padding: 34px 28px; display: flex; flex-direction: column; }
-.route-card .said { font-family: var(--font-display); font-weight: 500; font-size: 1.12rem; line-height: 1.45; color: var(--charcoal); }
-.route-card .route { margin-top: auto; padding-top: 22px; border-top: 1px solid var(--border); }
-.route-card .route-label { font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-sec); margin-bottom: 8px; display: block; }
-.route-card .entry { font-size: 0.92rem; font-weight: 500; color: var(--teal-dark); line-height: 1.55; }
-.route-card .entry a:hover { color: var(--teal); }
-@media (max-width: 1000px) { .route-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 600px) { .route-grid { grid-template-columns: 1fr; } }
-
-.offer-list { border-top: 1px solid var(--border); }
-.offer-item { border-bottom: 1px solid var(--border); scroll-margin-top: 90px; }
-.offer-head { width: 100%; display: flex; align-items: center; gap: 24px; padding: 30px 0; background: transparent; border: 0; text-align: left; color: inherit; cursor: pointer; }
-.offer-head .num { font-family: var(--font-display); font-weight: 600; font-size: 0.78rem; letter-spacing: 0.1em; color: var(--teal); width: 34px; flex-shrink: 0; }
-.offer-head .name { font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; color: var(--charcoal); flex: 1; line-height: 1.3; }
-.offer-head .line { font-size: 0.9rem; color: var(--text-sec); max-width: 360px; text-align: right; display: none; }
-@media (min-width: 900px) { .offer-head .line { display: block; } }
-.offer-toggle { width: 30px; height: 30px; border: 1.5px solid var(--border); border-radius: 50%; flex-shrink: 0; position: relative; transition: border-color 0.2s ease, background 0.2s ease; }
-.offer-toggle::before, .offer-toggle::after { content: ""; position: absolute; background: var(--charcoal); transition: transform 0.25s ease; }
-.offer-toggle::before { top: 50%; left: 8px; right: 8px; height: 1.5px; transform: translateY(-50%); }
-.offer-toggle::after { left: 50%; top: 8px; bottom: 8px; width: 1.5px; transform: translateX(-50%); }
-.offer-item.open .offer-toggle::after { transform: translateX(-50%) rotate(90deg) scaleY(0); }
-.offer-item.open .offer-toggle { border-color: var(--teal); background: #EBF6F8; }
-.offer-body { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
-.offer-item.open .offer-body { max-height: 900px; }
-.offer-inner { padding: 0 0 38px 58px; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
-.offer-inner h4 { font-family: var(--font-body); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal-dark); margin: 0 0 10px; font-weight: 600; }
-.offer-inner p { font-size: 0.94rem; line-height: 1.75; color: #444; }
-.offer-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; padding-top: 6px; }
-.offer-foot .time { font-size: 0.82rem; color: var(--text-sec); }
-.offer-foot .bound { font-size: 0.82rem; color: var(--text-sec); flex-basis: 100%; line-height: 1.65; }
-@media (max-width: 760px) { .offer-inner { grid-template-columns: 1fr; padding-left: 0; gap: 22px; } .offer-head { gap: 14px; } .offer-head .name { font-size: 1.15rem; } }
-
-.method-center { text-align: center; max-width: 640px; margin: 0 auto 44px; }
-.method-center .core { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.15rem, 2.2vw, 1.5rem); color: var(--teal-light); }
-.method-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.12); }
-.method-step { background: var(--charcoal); padding: 30px 24px; transition: background 0.35s ease; }
-.method-step .n { font-family: var(--font-display); font-size: 0.74rem; letter-spacing: 0.12em; color: var(--teal-light); }
-.method-step h3 { font-size: 1.2rem; color: var(--white); margin-top: 12px; }
-.method-step p { margin-top: 10px; font-size: 0.88rem; line-height: 1.65; color: rgba(255,255,255,0.62); }
-.method-step.lit { background: #353535; }
-.method-step.lit .n { color: var(--white); }
-.method-rule { text-align: center; margin-top: 36px; color: rgba(255,255,255,0.7); font-size: 0.98rem; }
-@media (max-width: 1000px) { .method-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 520px) { .method-grid { grid-template-columns: 1fr; } }
-
-.pill-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; justify-content: center; }
-.pill { border: 1px solid var(--border); padding: 12px 22px; font-size: 0.88rem; color: var(--charcoal); background: var(--white); transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease; cursor: default; }
-.pill:hover { transform: translateY(-2px); border-color: var(--teal); box-shadow: 0 6px 18px rgba(22,118,140,0.14); background: #F3FAFB; }
-.pill.lead { border-color: var(--teal); background: #F3FAFB; color: var(--teal-dark); font-weight: 500; }
-
-.area-row { display: grid; grid-template-columns: 2fr 3fr; gap: 40px; padding: 26px 0; border-top: 1px solid var(--border); align-items: baseline; scroll-margin-top: 90px; }
-.area-list .area-row:last-child { border-bottom: 1px solid var(--border); }
-.area-row h3 { font-size: 1.2rem; color: var(--charcoal); font-weight: 500; }
-.area-row .q { font-size: 0.95rem; color: var(--text-sec); line-height: 1.7; }
-.area-row .q em { display: block; margin-top: 6px; color: var(--charcoal); font-style: italic; }
-@media (max-width: 800px) { .area-row { grid-template-columns: 1fr; gap: 8px; } }
-
-.portfolio-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
-.portfolio-grid h2 { font-size: clamp(1.6rem, 2.8vw, 2.2rem); color: var(--charcoal); line-height: 1.3; }
-.portfolio-grid .body-copy { margin-top: 20px; font-size: 1rem; line-height: 1.85; color: #444; }
-.portfolio-side { text-align: center; }
-.portfolio-hint { font-size: 0.85rem; color: var(--text-sec); margin-bottom: 20px; }
-.portfolio-viz { position: relative; aspect-ratio: 1; max-width: 380px; margin: 0 auto 36px; }
-.portfolio-viz svg.links { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
-.rel-line { stroke: var(--border); stroke-width: 1.5; opacity: 1; transition: stroke 0.25s ease, stroke-width 0.25s ease, opacity 0.25s ease; }
-.rel-line.tension { stroke: var(--teal); stroke-width: 2; opacity: 0.55; }
-.rel-line.dim { opacity: 0.1; }
-.rel-line.hot { stroke-width: 3; }
-.rel-line.dependency.hot { stroke: var(--charcoal); opacity: 1; }
-.rel-line.tension.hot { stroke: var(--teal); opacity: 1; }
-.node-wrap { position: absolute; width: 74px; height: 74px; transform: translate(-50%, -50%); z-index: 1; }
-.portfolio-node { width: 100%; height: 100%; border-radius: 50%; background: var(--white); border: 1.5px solid var(--border); display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--font-display); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.02em; color: var(--charcoal); padding: 6px; line-height: 1.2; cursor: pointer; transition: border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease; }
-.node-wrap:hover .portfolio-node, .node-wrap:focus-within .portfolio-node, .node-wrap.locked .portfolio-node { border-color: var(--teal); color: var(--teal-dark); box-shadow: 0 8px 22px rgba(22,118,140,0.18); background: #F3FAFB; }
-.node-tag { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 8px; width: 112px; font-size: 0.58rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-sec); line-height: 1.35; text-align: center; }
-.node-tip { position: absolute; bottom: 108%; left: 50%; transform: translateX(-50%) translateY(6px); background: var(--charcoal); color: var(--white); font-size: 0.7rem; line-height: 1.5; padding: 10px 12px; width: 165px; opacity: 0; visibility: hidden; transition: opacity 0.2s ease, transform 0.2s ease; pointer-events: none; z-index: 6; text-align: left; font-weight: 400; }
-.node-wrap:hover .node-tip, .node-wrap:focus-within .node-tip { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
-.portfolio-legend { display: flex; gap: 26px; justify-content: center; margin-top: 20px; flex-wrap: wrap; }
-.legend-item { display: flex; align-items: center; gap: 8px; font-size: 0.78rem; color: var(--text-sec); }
-.legend-line { width: 24px; height: 2px; background: var(--border); flex-shrink: 0; }
-.legend-line.hot { background: var(--teal); height: 2.5px; opacity: 0.7; }
-.portfolio-info { margin-top: 24px; min-height: 100px; text-align: left; background: var(--off-white); border: 1px solid var(--border); padding: 20px 24px; }
-.portfolio-info .info-default { font-size: 0.88rem; color: var(--text-sec); font-style: italic; text-align: center; }
-.info-row { display: flex; align-items: flex-start; gap: 10px; font-size: 0.85rem; line-height: 1.6; color: var(--charcoal); padding: 6px 0; }
-.info-row .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--charcoal); flex-shrink: 0; margin-top: 5px; }
-.info-row .dot.tension { background: var(--teal); }
-@media (max-width: 900px) { .portfolio-grid { grid-template-columns: 1fr; gap: 40px; } }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;600&family=Poppins:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Compositions", "description": "A Strategic Communications Firm. Helping Organizations Communicate Through Complexity.", "url": "https://compositionsadvisory.com", "logo": "https://compositionsadvisory.com/assets/brand/icon-512.png", "email": "dana@compositionsadvisory.com", "areaServed": "Worldwide", "sameAs": ["https://www.linkedin.com/in/danamiddletonkc"]}</script>
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav solid" id="siteNav" aria-label="Primary">
-  <a href="/" class="logo-mark" aria-label="Compositions home">
-    <img src="/assets/Compositions-Off-White-Horizontal.png" alt="Compositions" class="logo-on-dark">
-    <img src="/assets/Compositions-Accent-Horizontal.png" alt="Compositions" class="logo-on-light">
-  </a>
-  <div class="nav-links">
-    <a href="/work/" class="nav-link active" aria-current="page">Work</a>
-    <a href="/believability/" class="nav-link">Believability</a>
-    <a href="/ideas/" class="nav-link">Ideas</a>
-    <a href="/about/" class="nav-link">About</a>
-    <a href="/say-do-check/" class="nav-link">Say/Do Check</a>
-    <a href="/#start" class="btn btn-teal nav-cta">Book a Consult</a>
+<body class="light-top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="index.html" aria-label="Compositions home">
+      <img class="lg-l" src="assets/brand/logo-h-offwhite.svg" alt="Compositions" width="1279" height="138">
+      <img class="lg-d" src="assets/brand/logo-h-graphite.svg" alt="Compositions" width="1279" height="138">
+    </a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav id="nav" aria-label="Main"><a href="services.html">How We Help</a><a href="leaders.html">Leaders & Managers</a><a href="work.html" aria-current="page">Work</a><a href="ideas.html">Ideas</a><a href="about.html">About</a><a class="btn" href="contact.html">Start a conversation</a></nav>
   </div>
-  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
-</nav>
+</header>
+<main id="main"><section class="op type">
+  <div class="wrap op-grid">
+    <div class="h"><span class="label rise">Work</span><h1 class="op-h lines"><span class="ln"><span>The work</span></span> <span class="ln"><span>behind the words.</span></span></h1></div>
+    <div class="s"><p class="lead rise d2">A portfolio of selected work, and the capabilities behind it. Each example shows how an important organizational priority became clear messages, practical resources and coordinated action.</p><p class="small rise d3">Organizations are anonymized. Photographs are representative and do not show the organizations described.</p></div>
+  </div>
+  <div class="wrap"><div class="op-band sharpen"><img data-px="0.1" src="assets/img/draft-takes-shape-1600.webp" srcset="assets/img/draft-takes-shape-800.webp 800w, assets/img/draft-takes-shape-1600.webp 1600w" sizes="100vw" alt="A hand editing a printed draft on a desk" loading="eager" fetchpriority="high" decoding="async"></div></div>
+</section>
 
-<div class="mobile-menu" id="mobileMenu">
-  <a href="/work/">Work</a>
-  <a href="/believability/">Believability</a>
-  <a href="/ideas/">Ideas</a>
-  <a href="/about/">About</a>
-  <a href="/say-do-check/">Say/Do Check</a>
-  <a href="/#start">Book a Consult</a>
+<div class="page"><div class="band-label" aria-hidden="true"><span>Work</span></div>
+<section class="pad-s side-pad" aria-labelledby="cap-h"><div class="wrap">
+  <div class="work-head" style="margin-top:0"><h2 id="cap-h" class="h3 rise">Core capabilities</h2><p class="rise d1">The kinds of work Compositions takes on, from advising on a single decision to delivering a full communications program.</p></div>
+  <ul class="capgrid"><li class="rise"><h3>Strategic &amp; executive communications</h3><p>Counsel, narratives and messages for leaders and important decisions.</p></li><li class="rise"><h3>Internal &amp; employee communications</h3><p>Channels, content and planning that help employees know what matters to them.</p></li><li class="rise"><h3>Change &amp; transformation communications</h3><p>Strategy and materials that prepare people for what is changing.</p></li><li class="rise"><h3>Brand, culture &amp; employee experience</h3><p>Employer brand, purpose and culture work connected to everyday experience.</p></li><li class="rise"><h3>Leadership &amp; manager development</h3><p>Learning and tools that prepare leaders to communicate with their teams.</p></li><li class="rise"><h3>Research, measurement &amp; effectiveness</h3><p>Listening, assessment and measures of how communication is working.</p></li><li class="rise"><h3>Mission, impact &amp; stakeholder communications</h3><p>Communications for mission-driven work, community impact and funders.</p></li><li class="rise"><h3>Communications operations &amp; governance</h3><p>Calendars, processes and roles that keep communication consistent.</p></li></ul>
+</div></section>
+<section class="side-pad" aria-labelledby="port-h"><div class="wrap">
+  <div class="work-head"><h2 id="port-h" class="h3 rise">Selected work</h2><p class="rise d1">Anonymized examples across executive communications, employee communications, brand, culture and frontline reach.</p></div>
+  <article class="story" id="decision">
+  <div class="im sharpen"><img src="assets/img/commitment-decisions-1600.webp" srcset="assets/img/commitment-decisions-800.webp 800w, assets/img/commitment-decisions-1600.webp 1600w" sizes="(max-width:860px) 100vw, 40vw" alt="Four colleagues in a focused discussion around a table" loading="lazy" decoding="async"></div>
+  <div class="tx">
+    <span class="status rise">Adopted as organizational policy &middot; Global professional services organization</span>
+    <h2 class="lines"><span class="ln"><span>A decision before the statement</span></span></h2>
+    <p class="sit rise d1">Executives faced growing pressure to respond publicly to sensitive social, political and humanitarian events. They needed a consistent way to decide when speaking was appropriate and what a statement might commit them to.</p>
+    <div class="outcome rise d1"><span class="label">What the work achieved</span><p>The framework was formally adopted as organizational policy. Senior leaders asked for more sessions, which led to a workshop at the global leadership summit.</p></div>
+    <div class="acc rise d2">
+      <details><summary><span>The contribution</span><span class="pl" aria-hidden="true"></span></summary><div class="body"><p>Developed a decision framework and response guidance, including a documented option to stay silent. Designed and delivered a scenario-based learning intensive, in person and virtually, to help senior leaders apply it.</p></div></details>
+    </div>
+  </div>
+</article>
+<article class="story" id="channel">
+  <div class="im sharpen"><img src="assets/img/collateral-layout-1600.webp" srcset="assets/img/collateral-layout-800.webp 800w, assets/img/collateral-layout-1600.webp 1600w" sizes="(max-width:860px) 100vw, 40vw" alt="Printed communications laid out on a worktable" loading="lazy" decoding="async"></div>
+  <div class="tx">
+    <span class="status rise">Launched as a monthly global publication &middot; Global professional services organization</span>
+    <h2 class="lines"><span class="ln"><span>From competing messages to one reliable channel</span></span></h2>
+    <p class="sit rise d1">Learning, culture, impact, technology and compliance news reached employees through competing messages. People could not tell what was meant for them.</p>
+    <div class="outcome rise d1"><span class="label">What the work achieved</span><p>The publication launched and ran monthly. The team observed higher attendance at development sessions after launch.</p></div>
+    <div class="acc rise d2">
+      <details><summary><span>The contribution</span><span class="pl" aria-hidden="true"></span></summary><div class="body"><p>Co-designed and managed a monthly global employee publication, with recognizable sections, an editorial calendar with a two-month look-ahead and a clear process for teams across functions to contribute.</p></div></details>
+    </div>
+  </div>
+</article>
+<article class="story" id="promise">
+  <div class="im sharpen"><img src="assets/img/office-lobby-silhouettes-1600.webp" srcset="assets/img/office-lobby-silhouettes-800.webp 800w, assets/img/office-lobby-silhouettes-1600.webp 1600w" sizes="(max-width:860px) 100vw, 40vw" alt="People crossing a quiet office lobby" loading="lazy" decoding="async"></div>
+  <div class="tx">
+    <span class="status rise">Narrative adopted into the global communications strategy &middot; Global professional services organization</span>
+    <h2 class="lines"><span class="ln"><span>Connecting the employer promise to employee experience</span></span></h2>
+    <p class="sit rise d1">Recruiting messages and internal brand language needed to reflect the organization's purpose, its values and what employees actually experienced at work.</p>
+    <div class="outcome rise d1"><span class="label">What the work achieved</span><p>The culture and impact narrative was adopted as a core theme of the global communications strategy and carried across internal and external communications.</p></div>
+    <div class="acc rise d2">
+      <details><summary><span>The contribution</span><span class="pl" aria-hidden="true"></span></summary><div class="body"><p>Developed the internal and employer brand strategy: purpose, employee value proposition, narrative, voice and the proof points recruiters and hiring managers use.</p></div></details>
+    </div>
+  </div>
+</article>
+<article class="story" id="frontline">
+  <div class="im sharpen"><img src="assets/img/frontline-briefing-1600.webp" srcset="assets/img/frontline-briefing-800.webp 800w, assets/img/frontline-briefing-1600.webp 1600w" sizes="(max-width:860px) 100vw, 40vw" alt="A production supervisor sharing news with his team at a shift huddle on a factory floor" loading="lazy" decoding="async"></div>
+  <div class="tx">
+    <span class="status rise">Strategy and tools developed &middot; Global manufacturing organization</span>
+    <h2 class="lines"><span class="ln"><span>Reaching people where they work</span></span></h2>
+    <p class="sit rise d1">Company strategy had to reach employees across offices, production facilities and frontline settings, many without regular access to digital channels. Managers needed information early.</p>
+    <div class="outcome rise d1"><span class="label">What the work produced</span><p>The strategy, plans and materials were developed with communications, HR, IT and marketing partners, giving the organization a foundation to carry the work forward.</p></div>
+    <div class="acc rise d2">
+      <details><summary><span>The contribution</span><span class="pl" aria-hidden="true"></span></summary><div class="body"><p>Developed the communications strategy and planning materials: a manager communications hub with toolkits, channel plans for frontline and production teams, and executive communications.</p></div></details>
+    </div>
+  </div>
+</article>
+</div></section>
+<section class="linen pad-s side-pad"><div class="wrap intro2">
+  <div class="a"><span class="label rise">Reach</span><p class="h3 rise d1" style="font-family:var(--head);text-transform:uppercase;color:var(--dc)">Experience across industries, cultures and working environments.</p></div>
+  <div class="b rise d1"><p>Global, national and regional organizations across the Americas, Europe, the Middle East, Africa and Asia-Pacific.</p><p>Sectors include marketing and creative services, professional services, healthcare and health insurance, manufacturing and nonprofit organizations, including frontline, remote, distributed and multi-brand workforces.</p><a class="tl" href="contact.html?start=portfolio">Request the portfolio <svg class="ar" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M0 6h14M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+</div></section>
 </div>
-
-<main id="main">
-
-<section class="page-hero bg-offwhite">
-  <div class="wrap">
-    <p class="eyebrow">Work</p>
-    <h1>Start with the problem you are trying to solve.</h1>
-    <p class="support">The message may need work. So may the reality it describes. Compositions begins with what you are trying to make clear, possible, or true, and brings in only what the situation requires.</p>
-    <div class="cta-row">
-      <a href="/#start" class="btn btn-teal">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a href="/say-do-check/" class="btn btn-ghost-dark">Take the Say/Do Check</a>
+<div class="pre-invite" aria-hidden="true"><img data-px="0.1" src="assets/img/many-parts-1600.webp" srcset="assets/img/many-parts-800.webp 800w, assets/img/many-parts-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>
+<section class="invite pad " aria-labelledby="inv-h">
+  <div class="wrap grid">
+    <div class="t">
+      <span class="label rise">Where to begin</span>
+      <h2 id="inv-h" class="h2 lines"><span class="ln"><span>Start with a conversation.</span></span></h2>
+      <p class="note rise d1">You don't need to have the problem fully defined or know which service you need. Tell us what's happening, and we'll work out a useful place to begin together.</p>
+      <div class="btns rise d2"><a class="btn" href="contact.html">Start a conversation <svg class="ar" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M0 6h14M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+    </div>
+    <div class="ways">
+      <a class="way rise" href="contact.html?start=clarity"><span class="label">For an important message or decision</span><h3>Message &amp; Decision Clarity Session</h3><p>Work through what needs to be said, what people need to understand and what questions still need answers.</p></a>
+      <a class="way rise d1" href="contact.html?start=review"><span class="label">For a clear view of what's working</span><h3>Communications Review</h3><p>Understand how well your communications are working, who may be missed and what to improve first.</p></a>
     </div>
   </div>
 </section>
-
-<!-- WHERE CONVERSATIONS BEGIN -->
-<section class="bg-white">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow center">Where Most Conversations Begin</p>
-      <h2>What you are hearing in the room points to where the work starts.</h2>
-      <p>You do not need to diagnose the problem or pick a service before reaching out.</p>
-    </div>
-    <div class="route-grid reveal">
-      <div class="route-card">
-        <p class="said">&ldquo;We need to determine what to do.&rdquo;</p>
-        <div class="route"><span class="route-label">Often begins with</span><p class="entry"><a href="#consult">Strategic Communications Consult</a></p></div>
-      </div>
-      <div class="route-card">
-        <p class="said">&ldquo;We know what we are doing, but people need to understand and act.&rdquo;</p>
-        <div class="route"><span class="route-label">Often begins with</span><p class="entry"><a href="#sprint">Communications Architecture Sprint</a><br><a href="#studio">Leader &amp; Manager Toolkit Studio</a></p></div>
-      </div>
-      <div class="route-card">
-        <p class="said">&ldquo;The commitment exists, but it is not translating into practice.&rdquo;</p>
-        <div class="route"><span class="route-label">Often begins with</span><p class="entry"><a href="#studio">Leader &amp; Manager Toolkit Studio</a><br><a href="#commitment-review">Commitment Review</a></p></div>
-      </div>
-      <div class="route-card">
-        <p class="said">&ldquo;We need to know what is happening and whether it is working.&rdquo;</p>
-        <div class="route"><span class="route-label">Often begins with</span><p class="entry"><a href="#communications-review">Communications Review</a><br><a href="#claims-evidence-review">Claims &amp; Evidence Review</a></p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- OFFERINGS -->
-<section class="bg-offwhite" id="offerings">
-  <div class="wrap">
-    <div class="section-head left reveal" style="max-width:720px;">
-      <p class="eyebrow">Ways to Work Together</p>
-      <h2>Seven ways in. Most conversations start with the first.</h2>
-      <p>Open any one to see who it is for and what you leave with. Many engagements begin in one place and draw on others as the evidence shows what is needed.</p>
-    </div>
-    <div class="offer-list reveal" id="offerList">
-      <div class="offer-item" id="consult">
-        <button class="offer-head" aria-expanded="false" aria-controls="consult-body"><span class="num">01</span><span class="name">Strategic Communications Consult</span><span class="line">One question. A clear next move.</span><span class="offer-toggle" aria-hidden="true"></span></button>
-        <div class="offer-body" id="consult-body" role="region" aria-label="Strategic Communications Consult">
-          <div class="offer-inner">
-            <div><h4>Who it is for</h4><p>One consequential communications question that needs senior judgment before anyone acts.</p></div>
-            <div><h4>What you leave with</h4><p>A Decision Brief: a clearer view of the problem, what the evidence suggests, and what to do next.</p></div>
-            <div class="offer-foot">
-              <span class="time">3 to 7 business days</span>
-              <a class="text-link" href="/#start">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              <span class="bound">Counsel and routing. It does not produce the strategy, the research, or the communications themselves.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="offer-item" id="sprint">
-        <button class="offer-head" aria-expanded="false" aria-controls="sprint-body"><span class="num">02</span><span class="name">Communications Architecture Sprint</span><span class="line">Turn a complex effort into a usable system.</span><span class="offer-toggle" aria-hidden="true"></span></button>
-        <div class="offer-body" id="sprint-body" role="region" aria-label="Communications Architecture Sprint">
-          <div class="offer-inner">
-            <div><h4>Who it is for</h4><p>Knowing what needs to be communicated, without an architecture that holds it together.</p></div>
-            <div><h4>What you leave with</h4><p>A communications architecture: audiences, narrative and messages, messengers, channels, sequence, manager roles, listening, measurement, and an activation roadmap. Narrative &amp; Message Architecture is built in.</p></div>
-            <div class="offer-foot">
-              <span class="time">2 to 4 weeks</span>
-              <a class="text-link" href="/#start">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              <span class="bound">The Sprint creates coherence and readiness. It does not execute the communications or guarantee adoption.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="offer-item" id="studio">
-        <button class="offer-head" aria-expanded="false" aria-controls="studio-body"><span class="num">03</span><span class="name">Leader &amp; Manager Communications Toolkit Studio</span><span class="line">Give the people carrying the message what they need.</span><span class="offer-toggle" aria-hidden="true"></span></button>
-        <div class="offer-body" id="studio-body" role="region" aria-label="Leader &amp; Manager Communications Toolkit Studio">
-          <div class="offer-inner">
-            <div><h4>Who it is for</h4><p>Leaders and managers expected to carry a change or priority to their teams, often learning it at the same time as everyone else.</p></div>
-            <div><h4>What you leave with</h4><p>Tools managers will use: a briefing, discussion guide, FAQ with an escalation path, job aids, a cascade plan, and a feedback loop back to leadership. Tested with managers in a working session.</p></div>
-            <div class="offer-foot">
-              <span class="time">Scoped to the populations involved</span>
-              <a class="text-link" href="/#start">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              <span class="bound">Built from your own communication and context, not drawn from a toolkit library.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="offer-item" id="communications-review">
-        <button class="offer-head" aria-expanded="false" aria-controls="communications-review-body"><span class="num">04</span><span class="name">Communications Review</span><span class="line">What is working, what is getting in the way, and what should change.</span><span class="offer-toggle" aria-hidden="true"></span></button>
-        <div class="offer-body" id="communications-review-body" role="region" aria-label="Communications Review">
-          <div class="offer-inner">
-            <div><h4>Who it is for</h4><p>Communications already in development or in market that need an honest read.</p></div>
-            <div><h4>What you leave with</h4><p>A review of how the communication is working for its audience and purpose, where the problem actually sits, and a Priority Action Matrix.</p></div>
-            <div class="offer-foot">
-              <span class="time">1 to 2 weeks focused, 3 to 6 weeks full</span>
-              <a class="text-link" href="/#start">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              <span class="bound">It identifies where the problem lives. It does not implement the changes.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="offer-item" id="commitment-review">
-        <button class="offer-head" aria-expanded="false" aria-controls="commitment-review-body"><span class="num">05</span><span class="name">Commitment Review</span><span class="line">Does the promise hold up, and what should leadership address next?</span><span class="offer-toggle" aria-hidden="true"></span></button>
-        <div class="offer-body" id="commitment-review-body" role="region" aria-label="Commitment Review">
-          <div class="offer-inner">
-            <div><h4>Who it is for</h4><p>A specific promise people are being asked to rely on, where leadership needs to know whether it is sufficiently supported.</p></div>
-            <div><h4>What you leave with</h4><p>A Commitment Profile, review findings, and a Leadership Decision Agenda that names contradictions, dependencies, and evidence gaps.</p></div>
-            <div class="offer-foot">
-              <span class="time">2 to 4 weeks focused, 5 to 10 weeks full</span>
-              <a class="text-link" href="/#start">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              <span class="bound">It clarifies requirements and dependencies. Functional owners deliver specialized conditions.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="offer-item" id="claims-evidence-review">
-        <button class="offer-head" aria-expanded="false" aria-controls="claims-evidence-review-body"><span class="num">06</span><span class="name">Claims &amp; Evidence Review</span><span class="line">What can we responsibly say, given what we can show?</span><span class="offer-toggle" aria-hidden="true"></span></button>
-        <div class="offer-body" id="claims-evidence-review-body" role="region" aria-label="Claims &amp; Evidence Review">
-          <div class="offer-inner">
-            <div><h4>Who it is for</h4><p>Organizations that report, propose, or promote results and need to know what the evidence supports.</p></div>
-            <div><h4>What you leave with</h4><p>A claims and evidence matrix, an evidence gap register, recommended claims language, and a short findings brief.</p></div>
-            <div class="offer-foot">
-              <span class="time">Scoped to the volume of claims</span>
-              <a class="text-link" href="/#start">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              <span class="bound">Not legal approval, audit, scientific validation, or regulatory certification.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="offer-item" id="capability-suite">
-        <button class="offer-head" aria-expanded="false" aria-controls="capability-suite-body"><span class="num">07</span><span class="name">Capability Suite</span><span class="line">Carry the work forward with your own people.</span><span class="offer-toggle" aria-hidden="true"></span></button>
-        <div class="offer-body" id="capability-suite-body" role="region" aria-label="Capability Suite">
-          <div class="offer-inner">
-            <div><h4>Who it is for</h4><p>Teams that have seen the work applied and want to sustain it with their own leaders, managers, and practitioners.</p></div>
-            <div><h4>What you leave with</h4><p>Workshops and practice sessions for leaders, managers, and teams, built on the work already done together.</p></div>
-            <div class="offer-foot">
-              <span class="time">Offered after a completed engagement</span>
-              <a class="text-link" href="/#start">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              <span class="bound">A continuation of the work, not a stand-alone course.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- METHOD -->
-<section class="bg-charcoal" id="method">
-  <div class="wrap">
-    <div class="method-center reveal">
-      <p class="eyebrow on-dark center">How the Work Gets Done</p>
-      <p class="core">The Problem to Solve / Outcome to Enable</p>
-      <p style="margin-top:14px;color:rgba(255,255,255,0.62);line-height:1.8;font-size:0.96rem;">Every engagement starts there, not with a deliverable. Then the work moves through eight stages.</p>
-    </div>
-    <div class="method-grid reveal" id="methodGrid">
-      <div class="method-step"><span class="n">01</span><h3>Frame</h3><p>Define what the communication needs to accomplish before deciding what to make.</p></div>
-      <div class="method-step"><span class="n">02</span><h3>Gather</h3><p>Collect enough evidence to understand what is actually happening.</p></div>
-      <div class="method-step"><span class="n">03</span><h3>Arrange</h3><p>Decide how the communications and what supports them need to work together.</p></div>
-      <div class="method-step"><span class="n">04</span><h3>Compose</h3><p>Create the communications, architecture, and tools within scope.</p></div>
-      <div class="method-step"><span class="n">05</span><h3>Proof</h3><p>Confirm the work is accurate, supportable, and ready to rely on.</p></div>
-      <div class="method-step"><span class="n">06</span><h3>Release</h3><p>Put it where the people who need it have to use it.</p></div>
-      <div class="method-step"><span class="n">07</span><h3>Read</h3><p>Find out what happened, for whom, and what it means.</p></div>
-      <div class="method-step"><span class="n">08</span><h3>Refine</h3><p>Use what was learned to improve, sustain, or start the next round.</p></div>
-    </div>
-    <p class="method-rule reveal">The method stays constant. The depth changes.</p>
-  </div>
-</section>
-
-<!-- SIGNATURE SOLUTIONS -->
-<section class="bg-white">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <p class="eyebrow center">When the Need Crosses More Than One Service</p>
-      <h2>Five configured solutions for situations leaders recognize.</h2>
-      <p>They are shaped to your situation, not sold as fixed packages.</p>
-    </div>
-    <div class="pill-grid reveal">
-      <span class="pill lead">Culture &amp; Employee Experience</span>
-      <span class="pill lead">Change &amp; Transformation Activation</span>
-      <span class="pill">Mission &amp; Values: From Definition to Operation</span>
-      <span class="pill">Brand Promise Alignment</span>
-      <span class="pill">Impact Strategy, Evidence &amp; Communications</span>
-    </div>
-  </div>
-</section>
-
-<!-- FIVE AREAS -->
-<section class="bg-offwhite expertise-section">
-  <div class="wrap">
-    <div class="reveal" style="max-width:680px;margin-bottom:16px;">
-      <p class="eyebrow">Where Compositions Specializes</p>
-      <h2 style="font-size:clamp(1.5rem,2.6vw,2rem);color:var(--charcoal);line-height:1.3;">Five areas of organizational commitment.</h2>
-    </div>
-    <div class="area-list reveal">
-      <div class="area-row" id="culture-workforce"><h3>Culture &amp; Workforce</h3><p class="q">Does the employee promise match the experience the organization creates?<em>&ldquo;The message reached the office. The people on the floor still haven't heard it.&rdquo;</em></p></div>
-      <div class="area-row" id="strategic-change-transformation"><h3>Strategic Change &amp; Transformation</h3><p class="q">Are people only informed about the change, or able and supported to carry it out?<em>&ldquo;People understood the change, but some are still working the old way.&rdquo;</em></p></div>
-      <div class="area-row" id="brand-customer-promise"><h3>Brand &amp; Customer Promise</h3><p class="q">Can the organization consistently sustain what customers have been promised?</p></div>
-      <div class="area-row" id="mission-purpose-values"><h3>Mission, Purpose &amp; Values</h3><p class="q">What should guide the organization's decisions, conduct, and identity?</p></div>
-      <div class="area-row" id="social-impact-community"><h3>Social Impact &amp; Community</h3><p class="q">What changed, for whom, and what can the organization responsibly claim?</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- SEVERAL COMMITMENTS -->
-<section class="bg-white" id="several-commitments">
-  <div class="wrap portfolio-grid">
-    <div class="reveal">
-      <p class="eyebrow">When Several Commitments Interact</p>
-      <h2>Organizations rarely carry just one commitment at a time.</h2>
-      <p class="body-copy">Culture, transformation, brand, workforce, values, and social impact may be managed separately. In practice, they often depend on the same leaders, authority, resources, systems, and stakeholder trust.</p>
-      <p class="body-copy">It helps to see what each is producing, how they reinforce or compete with one another, and what the arrangement produces as a whole. A portfolio-level look at this is planned as a later offering, Change Load Review, and is scoped separately.</p>
-    </div>
-    <div class="reveal portfolio-side">
-      <p class="portfolio-hint">Hover or select a commitment to see how it connects, and why.</p>
-      <div class="portfolio-viz" id="portfolioViz">
-        <svg class="links" viewBox="0 0 380 380" id="portfolioLinks" aria-hidden="true"></svg>
-      </div>
-      <div class="portfolio-legend">
-        <div class="legend-item"><span class="legend-line"></span> Depends on another commitment</div>
-        <div class="legend-item"><span class="legend-line hot"></span> Can pull against another</div>
-      </div>
-      <div class="portfolio-info" id="portfolioInfo" aria-live="polite">
-        <p class="info-default">Hover or select a commitment above to see how it connects.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="bg-charcoal cta-band">
-  <div class="wrap reveal">
-    <p class="eyebrow on-dark center">Book a Consult</p>
-    <h2>Bring one question. Leave with a clearer next move.</h2>
-    <div class="cta-row">
-      <a href="/#start" class="btn btn-teal">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a href="/say-do-check/" class="btn btn-ghost">Take the Say/Do Check</a>
-    </div>
-  </div>
-</section>
-
 </main>
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div>
-        <a href="/" class="footer-brand" aria-label="Compositions home">
-          <img src="/assets/Compositions-Off-White-Horizontal.png" alt="Compositions">
-        </a>
-        <p class="footer-sign">Words. Made True.</p>
-        <p class="footer-tag">A Strategic Communications Firm for consequential organizational commitments.</p>
+<footer class="ft">
+  <div class="wrap">
+    <div class="g">
+      <div class="brand">
+        <img src="assets/brand/logo-h-offwhite.svg" alt="Compositions" width="1279" height="138" loading="lazy">
+        <p class="desc">A Strategic Communications Firm</p>
+        <p class="pos">Helping Organizations Communicate Through Complexity</p>
       </div>
-      <div class="footer-cols">
-        <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="/work/">Work</a></li>
-            <li><a href="/believability/">Believability</a></li>
-            <li><a href="/ideas/">Ideas</a></li>
-            <li><a href="/about/">About</a></li>
-            <li><a href="/say-do-check/">Say/Do Check</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Connect</h4>
-          <ul>
-            <li><a href="/#start">Book a Consult</a></li>
-            <li><a href="/portfolio-request/">Request Dana's portfolio</a></li>
-            <li><a href="https://www.linkedin.com/in/danamiddletonkc/" target="_blank" rel="noopener">LinkedIn</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="/privacy/">Privacy</a></li>
-            <li><a href="/terms/">Terms</a></li>
-            <li><a href="/disclaimer/">Disclaimer</a></li>
-            <li><a href="/accessibility/">Accessibility</a></li>
-          </ul>
-        </div>
+      <div class="cols">
+        <div><h4>Explore</h4><ul><li><a href="services.html">How We Help</a></li><li><a href="leaders.html">Leaders & Managers</a></li><li><a href="work.html">Work</a></li><li><a href="ideas.html">Ideas</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div><h4>Connect</h4><ul><li><a href="contact.html">Start a Conversation</a></li><li><a href="contact.html?start=portfolio">Request the Portfolio</a></li><li><a href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">LinkedIn</a></li><li><a href="mailto:dana@compositionsadvisory.com">Email</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="accessibility.html">Accessibility</a></li></ul></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>Compositions | Strategic Communications Firm</span>
-      <span>&copy; 2026 Compositions. All rights reserved.</span>
-    </div>
+    <div class="base"><span>&copy; 2027 Compositions. All rights reserved.</span><span>Compositions, A Strategic Communications Firm</span></div>
   </div>
 </footer>
-
-<button class="back-to-top" id="backToTop" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<script src="/assets/site.js"></script>
-
-<script>
-/* Offerings accordion, with hash links that open the matching item */
-(function () {
-  var items = document.querySelectorAll('.offer-item');
-  function setOpen(item, open) {
-    item.classList.toggle('open', open);
-    item.querySelector('.offer-head').setAttribute('aria-expanded', String(open));
-  }
-  items.forEach(function (item) {
-    item.querySelector('.offer-head').addEventListener('click', function () { setOpen(item, !item.classList.contains('open')); });
-  });
-  function openFromHash() {
-    if (!location.hash) return;
-    var t = document.querySelector(location.hash);
-    if (t && t.classList.contains('offer-item')) {
-      setOpen(t, true);
-      setTimeout(function () { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120);
-    }
-  }
-  window.addEventListener('hashchange', openFromHash);
-  openFromHash();
-  if (!location.hash && items[0]) setOpen(items[0], true);
-})();
-
-/* Method stages light up in sequence when they come into view */
-(function () {
-  var steps = document.querySelectorAll('.method-step');
-  var grid = document.getElementById('methodGrid');
-  if (!grid || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var o = new IntersectionObserver(function (es) {
-    es.forEach(function (e) {
-      if (e.isIntersecting) {
-        steps.forEach(function (s, i) {
-          setTimeout(function () { s.classList.add('lit'); setTimeout(function () { s.classList.remove('lit'); }, 700); }, i * 260);
-        });
-        o.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.5 });
-  o.observe(grid);
-})();
-
-/* Commitments network: singular commitments, real dependency and tension relationships */
-(function () {
-  var viz = document.getElementById('portfolioViz');
-  var svg = document.getElementById('portfolioLinks');
-  var info = document.getElementById('portfolioInfo');
-  if (!viz || !svg) return;
-  var SIZE = 380, CX = 190, CY = 190, R = 148;
-  var lockedNode = null;
-  var NODES = [
-    { id: 'brand', label: 'Customer Promise', tag: 'Brand & Customer Promise', angle: 0, q: 'Can operations consistently deliver the promise?' },
-    { id: 'values', label: 'Values', tag: 'Mission, Purpose & Values', angle: 60, q: 'Do decisions reflect what we say we value?' },
-    { id: 'transformation', label: 'Transformation', tag: 'Strategic Change & Transformation', angle: 120, q: 'Is the organization able to change, not just informed of it?' },
-    { id: 'impact', label: 'Impact', tag: 'Social Impact & Community', angle: 180, q: 'Can we show what actually changed?' },
-    { id: 'workforce', label: 'EVP', tag: 'Culture & Workforce', angle: 240, q: 'Does the employee experience match what we promise candidates?' },
-    { id: 'culture', label: 'Culture', tag: 'Culture & Workforce', angle: 300, q: 'Is what people experience day to day what we describe?' }
-  ];
-  var EDGES = [
-    { a: 'values', b: 'culture', type: 'dependency', desc: 'Culture depends on whether values are applied in decisions, not just stated.' },
-    { a: 'values', b: 'transformation', type: 'dependency', desc: 'Transformation asks people to act differently, and its credibility depends on whether that fits the stated values.' },
-    { a: 'workforce', b: 'transformation', type: 'dependency', desc: 'Transformation requires the workforce capacity and trust the EVP promises.' },
-    { a: 'brand', b: 'impact', type: 'dependency', desc: 'Brand and impact are both public claims about the organization. Inconsistency in one exposes the other.' },
-    { a: 'culture', b: 'workforce', type: 'dependency', desc: 'Employee experience and culture are read as one thing by the people living inside them.' },
-    { a: 'workforce', b: 'brand', type: 'dependency', desc: 'The customer promise depends on the employee experience the EVP actually describes.' },
-    { a: 'values', b: 'impact', type: 'dependency', desc: 'Impact claims are often justified by the same stated values. Inconsistency undermines both.' },
-    { a: 'culture', b: 'transformation', type: 'tension', desc: 'New ways of working can contradict long-standing cultural norms if the transition is not managed.' },
-    { a: 'workforce', b: 'impact', type: 'tension', desc: 'Community investment and workforce investment can compete for the same budget and attention.' }
-  ];
-  function pos(deg) { var a = deg * Math.PI / 180; return { x: CX + R * Math.sin(a), y: CY - R * Math.cos(a) }; }
-  function byId(id) { return NODES.filter(function (n) { return n.id === id; })[0]; }
-  var nodeEls = {};
-  NODES.forEach(function (n) {
-    var p = pos(n.angle);
-    var w = document.createElement('div');
-    w.className = 'node-wrap';
-    w.style.left = (p.x / SIZE * 100) + '%';
-    w.style.top = (p.y / SIZE * 100) + '%';
-    w.tabIndex = 0;
-    w.setAttribute('role', 'button');
-    w.innerHTML = '<div class="portfolio-node">' + n.label + '</div><div class="node-tag">' + n.tag + '</div><div class="node-tip">' + n.q + '</div>';
-    viz.appendChild(w);
-    nodeEls[n.id] = w;
-    w.addEventListener('mouseenter', function () { if (!lockedNode) highlight(n.id); });
-    w.addEventListener('mouseleave', function () { if (!lockedNode) clearHighlight(); });
-    w.addEventListener('focus', function () { if (!lockedNode) highlight(n.id); });
-    w.addEventListener('blur', function () { if (!lockedNode) clearHighlight(); });
-    w.addEventListener('click', function () {
-      if (lockedNode === n.id) { lockedNode = null; clearHighlight(); w.classList.remove('locked'); }
-      else {
-        if (lockedNode && nodeEls[lockedNode]) nodeEls[lockedNode].classList.remove('locked');
-        lockedNode = n.id; w.classList.add('locked'); highlight(n.id);
-      }
-    });
-    w.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); w.click(); } });
-  });
-  var lines = [];
-  EDGES.forEach(function (e) {
-    var pa = pos(byId(e.a).angle), pb = pos(byId(e.b).angle);
-    var l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-    l.setAttribute('x1', pa.x); l.setAttribute('y1', pa.y); l.setAttribute('x2', pb.x); l.setAttribute('y2', pb.y);
-    l.classList.add('rel-line', e.type);
-    svg.appendChild(l);
-    lines.push({ el: l, edge: e });
-  });
-  function highlight(id) {
-    lines.forEach(function (o) {
-      if (o.edge.a === id || o.edge.b === id) { o.el.classList.add('hot'); o.el.classList.remove('dim'); }
-      else { o.el.classList.add('dim'); o.el.classList.remove('hot'); }
-    });
-    info.innerHTML = EDGES.filter(function (e) { return e.a === id || e.b === id; }).map(function (e) {
-      var other = byId(e.a === id ? e.b : e.a);
-      return '<div class="info-row"><span class="dot ' + (e.type === 'tension' ? 'tension' : '') + '"></span><span><strong>' + other.label + '</strong>: ' + e.desc + '</span></div>';
-    }).join('');
-  }
-  function clearHighlight() {
-    lines.forEach(function (o) { o.el.classList.remove('hot', 'dim'); });
-    info.innerHTML = '<p class="info-default">Hover or select a commitment above to see how it connects.</p>';
-  }
-})();
-</script>
+<button class="totop" aria-label="Back to top"><svg width="14" height="16" viewBox="0 0 14 16" fill="none" aria-hidden="true"><path d="M7 15V2M1 7l6-6 6 6" stroke="currentColor" stroke-width="1.5"/></svg></button>
+<script src="assets/site.js"></script>
 </body>
 </html>

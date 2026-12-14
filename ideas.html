@@ -1,317 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="index, follow">
-<title>Ideas | Compositions</title>
-<meta name="description" content="Original thinking from Compositions on the commitments organizations make and what it takes to keep them.">
-<link rel="canonical" href="https://compositionsadvisory.com/ideas/">
-<meta property="og:title" content="Ideas | Compositions">
-<meta property="og:description" content="Original thinking from Compositions on the commitments organizations make and what it takes to keep them.">
-<meta property="og:image" content="https://compositionsadvisory.com/assets/og-image.png">
-<meta property="og:url" content="https://compositionsadvisory.com/ideas/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leadership, Communication &amp; Believability | Compositions</title>
+<meta name="description" content="Essays and practical insights on leadership, communication, organizational life and what makes our words worth believing.">
+<meta name="author" content="Dana Middleton">
+<link rel="canonical" href="https://compositionsadvisory.com/ideas">
+<meta name="theme-color" content="#272727">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Compositions">
+<meta property="og:title" content="Leadership, Communication &amp; Believability | Compositions">
+<meta property="og:description" content="Essays and practical insights on leadership, communication, organizational life and what makes our words worth believing.">
+<meta property="og:url" content="https://compositionsadvisory.com/ideas">
+<meta property="og:image" content="https://compositionsadvisory.com/assets/og/og-ideas.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Compositions. Helping Organizations Communicate Through Complexity.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" href="/assets/logo-square-color.png">
-<link rel="apple-touch-icon" href="/assets/logo-square-color.png">
+<meta name="twitter:title" content="Leadership, Communication &amp; Believability | Compositions">
+<meta name="twitter:description" content="Essays and practical insights on leadership, communication, organizational life and what makes our words worth believing.">
+<meta name="twitter:image" content="https://compositionsadvisory.com/assets/og/og-ideas.png">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
-
-<style>
-.ideas-hero { padding-bottom: 48px; }
-.filter-bar { display: flex; gap: 36px; overflow-x: auto; padding: 0 32px 0; border-bottom: 1px solid var(--border); scrollbar-width: none; max-width: var(--max-width); margin: 0 auto; }
-.filter-bar::-webkit-scrollbar { display: none; }
-.filter-tab { flex: 0 0 auto; font-family: var(--font-display); font-weight: 500; font-size: 0.82rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-sec); padding-bottom: 14px; border: 0; border-bottom: 2px solid transparent; white-space: nowrap; transition: color 0.2s ease, border-color 0.2s ease; background: none; }
-.filter-tab:hover { color: var(--charcoal); }
-.filter-tab.active { color: var(--teal-dark); border-bottom-color: var(--teal); }
-.article-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; padding: 48px 32px 80px; max-width: var(--max-width); margin: 0 auto; }
-.article-card { display: block; background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--border); padding: 30px 28px; transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease; }
-.article-card:hover { border-top-color: var(--teal); box-shadow: 0 14px 32px rgba(0,0,0,0.07); transform: translateY(-3px); }
-.article-card .cat-tag { display: block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-dark); margin-bottom: 14px; }
-.article-card h3 { font-size: 1.22rem; color: var(--charcoal); line-height: 1.35; margin-bottom: 12px; transition: color 0.2s ease; }
-.article-card:hover h3 { color: var(--teal-dark); }
-.article-card .desc { font-size: 0.92rem; color: var(--text-sec); line-height: 1.7; }
-.article-card .card-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--border); }
-.article-card .read-link { font-size: 0.85rem; font-weight: 600; color: var(--teal-dark); display: inline-flex; align-items: center; gap: 6px; transition: gap 0.2s ease; }
-.article-card:hover .read-link { gap: 10px; }
-.article-card .read-time { font-size: 0.8rem; color: var(--text-sec); }
-.skeleton-card { background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--border); padding: 30px 28px; }
-.skeleton-line { height: 12px; background: var(--off-white); margin-bottom: 10px; animation: shimmer 1.4s infinite; }
-.skeleton-line.tag { width: 35%; height: 10px; }
-.skeleton-line.title { height: 20px; width: 88%; margin-top: 12px; }
-.skeleton-line.title2 { height: 20px; width: 60%; }
-.skeleton-line.desc { width: 100%; margin-top: 14px; }
-.skeleton-line.desc2 { width: 75%; }
-@keyframes shimmer { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.9; } }
-.empty-state { grid-column: 1 / -1; text-align: center; padding: 64px 24px; }
-.empty-state h3 { font-size: 1.25rem; color: var(--charcoal); font-weight: 500; margin-bottom: 10px; }
-.empty-state p { color: var(--text-sec); font-size: 0.92rem; line-height: 1.7; max-width: 440px; margin: 0 auto; }
-.notify-band { text-align: center; padding: 64px 32px; border-top: 1px solid var(--border); }
-.notify-band h2 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); color: var(--charcoal); max-width: 520px; margin: 0 auto; line-height: 1.4; }
-.notify-band p { margin-top: 14px; color: var(--text-sec); font-size: 0.92rem; max-width: 460px; margin-left: auto; margin-right: auto; line-height: 1.7; }
-.notify-form { display: flex; gap: 2px; max-width: 440px; margin: 28px auto 0; }
-.notify-form input { flex: 1; min-width: 0; border: 1px solid var(--border); padding: 14px 16px; font-family: var(--font-body); font-size: 0.9rem; background: var(--white); color: var(--text); }
-.notify-form input:focus { outline: none; border-color: var(--teal); }
-.notify-form button { flex-shrink: 0; border: 0; }
-.notify-ok { display: none; margin-top: 22px; color: var(--teal-dark); font-weight: 500; }
-.notify-ok.show { display: block; }
-@media (max-width: 800px) { .article-grid { grid-template-columns: 1fr; padding: 36px 22px 64px; } .filter-bar { padding: 0 22px; gap: 26px; } .notify-form { flex-direction: column; } }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;600&family=Poppins:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Compositions", "description": "A Strategic Communications Firm. Helping Organizations Communicate Through Complexity.", "url": "https://compositionsadvisory.com", "logo": "https://compositionsadvisory.com/assets/brand/icon-512.png", "email": "dana@compositionsadvisory.com", "areaServed": "Worldwide", "sameAs": ["https://www.linkedin.com/in/danamiddletonkc"]}</script>
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav solid" id="siteNav" aria-label="Primary">
-  <a href="/" class="logo-mark" aria-label="Compositions home">
-    <img src="/assets/Compositions-Off-White-Horizontal.png" alt="Compositions" class="logo-on-dark">
-    <img src="/assets/Compositions-Accent-Horizontal.png" alt="Compositions" class="logo-on-light">
-  </a>
-  <div class="nav-links">
-    <a href="/work/" class="nav-link">Work</a>
-    <a href="/believability/" class="nav-link">Believability</a>
-    <a href="/ideas/" class="nav-link active" aria-current="page">Ideas</a>
-    <a href="/about/" class="nav-link">About</a>
-    <a href="/say-do-check/" class="nav-link">Say/Do Check</a>
-    <a href="/#start" class="btn btn-teal nav-cta">Book a Consult</a>
+<body class="light-top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="index.html" aria-label="Compositions home">
+      <img class="lg-l" src="assets/brand/logo-h-offwhite.svg" alt="Compositions" width="1279" height="138">
+      <img class="lg-d" src="assets/brand/logo-h-graphite.svg" alt="Compositions" width="1279" height="138">
+    </a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav id="nav" aria-label="Main"><a href="services.html">How We Help</a><a href="leaders.html">Leaders & Managers</a><a href="work.html">Work</a><a href="ideas.html" aria-current="page">Ideas</a><a href="about.html">About</a><a class="btn" href="contact.html">Start a conversation</a></nav>
   </div>
-  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
-</nav>
-
-<div class="mobile-menu" id="mobileMenu">
-  <a href="/work/">Work</a>
-  <a href="/believability/">Believability</a>
-  <a href="/ideas/">Ideas</a>
-  <a href="/about/">About</a>
-  <a href="/say-do-check/">Say/Do Check</a>
-  <a href="/#start">Book a Consult</a>
-</div>
-
-<main id="main">
-
-<section class="bg-white page-hero ideas-hero">
-  <div class="wrap reveal visible">
-    <p class="eyebrow">Ideas</p>
-    <h1>Original thinking on the commitments organizations make and what it takes to keep them.</h1>
+</header>
+<main id="main"><section class="op type inset">
+  <div class="wrap op-grid">
+    <div class="h"><span class="label rise">Ideas</span><h1 class="op-h lines"><span class="ln"><span>Notes on</span></span> <span class="ln"><span>communicating</span></span> <span class="ln"><span>through complexity.</span></span></h1></div>
+    <div class="s"><p class="lead rise d2">Essays and practical insights on leadership, communication, organizational life and what makes our words worth believing.</p></div><div class="op-inset sharpen"><img src="assets/img/draft-square-1600.webp" srcset="assets/img/draft-square-800.webp 800w, assets/img/draft-square-1600.webp 1600w" sizes="(max-width:860px) 60vw, 24vw" alt="A hand editing a printed draft" loading="eager" fetchpriority="high" decoding="async"></div>
   </div>
+  
 </section>
 
-<!-- Start here: value before ask -->
-<section class="bg-offwhite" style="padding:64px 32px;">
+<div class="page"><div class="band-label" aria-hidden="true"><span>Ideas</span></div>
+<section class="pad-s side-pad" aria-labelledby="ess-h"><div class="wrap">
+  <h2 id="ess-h" class="label rise">Essays</h2>
+  <div class="posts" id="posts" aria-live="polite">
+    <div class="empty compact rise"><h3>Join the conversation.</h3><p>Essays and practical insights on leadership, communication, evidence and the relationship between what organizations say and what people experience are shared on LinkedIn while this page grows. <a class="tl" href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">Follow on LinkedIn <svg class="ar" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M0 6h14M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a></p></div>
+  </div>
+</div></section>
+
+<section id="believability" class="dark pad side-pad belief" aria-labelledby="bel-h">
+  <img class="wm" src="assets/brand/icon-offwhite.svg" alt="" aria-hidden="true">
   <div class="wrap">
-    <div class="resource-grid reveal">
-      <a class="resource-card" href="/say-do-check/">
-        <span class="kicker">Self-check &middot; 4 minutes</span>
-        <h3>The Say/Do Check</h3>
-        <p>Eleven short statements about a commitment you are responsible for. A plain-language read and three questions for your team.</p>
-        <span class="text-link">Take the check <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-      <a class="resource-card" href="/field-guide/">
-        <span class="kicker">Field guide</span>
-        <h3>The 10 Signals Field Guide</h3>
-        <p>Ten signs that what an organization says and what it does are pulling apart, with a tracker and a summary you can share.</p>
-        <span class="text-link">Open the guide <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-      <a class="resource-card" href="/believability/">
-        <span class="kicker">An idea</span>
-        <h3>What makes a promise worth believing?</h3>
-        <p>The six-stage sequence from promise, to conditions, to proof, to belief and trust.</p>
-        <span class="text-link">Read about Believability <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
+    <span class="label rise">Believability</span>
+    <h2 id="bel-h" class="h2 lines" style="max-width:12em"><span class="ln"><span>What makes a promise</span></span> <span class="ln"><span>worth believing?</span></span></h2>
+    <div class="intro2" style="margin-top:48px">
+      <div class="a"><p class="lead rise" style="color:#CFCCC6">Believability explores the relationship between what we say, what we do and the evidence people have for trusting our words.</p></div>
+      <div class="b rise d1"><p style="color:#CFCCC6">Through essays and reflection, Believability examines what makes commitments credible, what happens when words and experience diverge, and how these questions shape our lives and the organizations we belong to.</p></div>
+    </div>
+    <p class="label rise" style="margin-top:64px">What we write about</p>
+    <ul class="pillars q rise d1"><li><b>Leadership, Communications &amp; Organizational Transformation</b><span>What conditions must exist for people to understand, believe and act with confidence?</span></li><li><b>Words &amp; Responsibility</b><span>What responsibility do our words create?</span></li><li><b>Evidence &amp; Discernment</b><span>What gives us reasonable grounds to believe?</span></li><li><b>Regard &amp; Reciprocity</b><span>What are we asked to give, and what do we experience in return?</span></li><li><b>Agency &amp; Boundaries</b><span>What belongs to us, and what choices are available?</span></li><li><b>Intentional Participation &amp; Becoming</b><span>What can we meaningfully create, contribute to and become?</span></li></ul>
+  </div>
+</section>
+</div>
+<div class="pre-invite" aria-hidden="true"><img data-px="0.1" src="assets/img/working-city-band-1600.webp" srcset="assets/img/working-city-band-800.webp 800w, assets/img/working-city-band-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>
+<section class="invite pad " aria-labelledby="inv-h">
+  <div class="wrap grid">
+    <div class="t">
+      <span class="label rise">Where to begin</span>
+      <h2 id="inv-h" class="h2 lines"><span class="ln"><span>Start with a conversation.</span></span></h2>
+      <p class="note rise d1">You don't need to have the problem fully defined or know which service you need. Tell us what's happening, and we'll work out a useful place to begin together.</p>
+      <div class="btns rise d2"><a class="btn" href="contact.html">Start a conversation <svg class="ar" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M0 6h14M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+    </div>
+    <div class="ways">
+      <a class="way rise" href="contact.html?start=clarity"><span class="label">For an important message or decision</span><h3>Message &amp; Decision Clarity Session</h3><p>Work through what needs to be said, what people need to understand and what questions still need answers.</p></a>
+      <a class="way rise d1" href="contact.html?start=review"><span class="label">For a clear view of what's working</span><h3>Communications Review</h3><p>Understand how well your communications are working, who may be missed and what to improve first.</p></a>
     </div>
   </div>
 </section>
-
-<section class="bg-white" style="padding:56px 0 0;">
-<div class="filter-bar" id="filterBar" role="group" aria-label="Filter by category">
-  <button class="filter-tab active" data-filter="all">All</button>
-  <button class="filter-tab" data-filter="Communications and Credibility">Communications and Credibility</button>
-  <button class="filter-tab" data-filter="Culture and Workforce">Culture and Workforce</button>
-  <button class="filter-tab" data-filter="Brand and Customer Promise">Brand and Customer Promise</button>
-  <button class="filter-tab" data-filter="Change and Transformation">Change and Transformation</button>
-  <button class="filter-tab" data-filter="Mission, Values, and Leadership">Mission, Values, and Leadership</button>
-  <button class="filter-tab" data-filter="Social Impact and Community">Social Impact and Community</button>
-  <button class="filter-tab" data-filter="Evidence, Investment, and Governance">Evidence, Investment, and Governance</button>
-</div>
-
-<div class="article-grid" id="articleGrid" aria-live="polite">
-  <div class="skeleton-card"><div class="skeleton-line tag"></div><div class="skeleton-line title"></div><div class="skeleton-line title2"></div><div class="skeleton-line desc"></div><div class="skeleton-line desc2"></div></div>
-  <div class="skeleton-card"><div class="skeleton-line tag"></div><div class="skeleton-line title"></div><div class="skeleton-line title2"></div><div class="skeleton-line desc"></div><div class="skeleton-line desc2"></div></div>
-</div>
-</section>
-
-<section class="bg-white" style="padding:0;">
-  <div class="wrap notify-band reveal">
-    <p class="eyebrow center">Stay Notified</p>
-    <h2>New pieces published when the pattern is worth naming.</h2>
-    <p>No newsletter, no roundups. One piece when it is ready.</p>
-    <form class="notify-form" id="notifyForm" name="ideas-notify" method="POST" data-netlify="true">
-      <input type="hidden" name="form-name" value="ideas-notify">
-      <input type="email" name="email" placeholder="you@organization.com" required aria-label="Email address">
-      <button type="submit" class="btn btn-teal">Notify me</button>
-    </form>
-    <p class="notify-ok" id="notifyOk" role="status">Thank you. You are on the list.</p>
-  </div>
-</section>
-
-<section class="bg-charcoal cta-band">
-  <div class="wrap reveal">
-    <p class="eyebrow on-dark center">Book a Consult</p>
-    <h2>Seeing your own situation in these pieces?</h2>
-    <div class="cta-row">
-      <a href="/#start" class="btn btn-teal">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a href="/say-do-check/" class="btn btn-ghost">Take the Say/Do Check</a>
-    </div>
-  </div>
-</section>
-
 </main>
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div>
-        <a href="/" class="footer-brand" aria-label="Compositions home">
-          <img src="/assets/Compositions-Off-White-Horizontal.png" alt="Compositions">
-        </a>
-        <p class="footer-sign">Words. Made True.</p>
-        <p class="footer-tag">A Strategic Communications Firm for consequential organizational commitments.</p>
+<script>
+{
+  const grid = document.getElementById('posts');
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const meta = (t) => { const m = t.match(/^---\r?\n([\s\S]*?)\r?\n---/); const o = {}; if (!m) return o; let k = null; m[1].split(/\r?\n/).forEach((l) => { const i = l.indexOf(':'); if (i > 0 && /^[A-Za-z_]+$/.test(l.slice(0, i))) { k = l.slice(0, i); o[k] = l.slice(i + 1).trim().replace(/^["']|["']$/g, ''); } else if (k && /^\s+/.test(l)) { o[k] += ' ' + l.trim(); } }); return o; };
+  const SINCE = new Date('2026-12-01');
+  const API = 'https://api.github.com/repos/dana788/compositions-site/contents/_posts';
+  const RAW = 'https://raw.githubusercontent.com/dana788/compositions-site/main/_posts/';
+  fetch(API).then((r) => { if (!r.ok) throw 0; return r.json(); })
+    .then((files) => Promise.all(files.filter((f) => f.name.endsWith('.md')).map((f) => fetch(RAW + f.name).then((r) => r.text()).then((t) => Object.assign({ slug: f.name.replace(/\.md$/, '') }, meta(t))))))
+    .then((posts) => {
+      posts = posts.filter((p) => p.title && new Date(p.date) >= SINCE).sort((a, b) => new Date(b.date) - new Date(a.date));
+      if (!posts.length) return;
+      grid.innerHTML = posts.map((p) => '<a class="post-card" href="post.html?slug=' + encodeURIComponent(p.slug) + '"><span class="label">' + esc(p.category || 'Essay') + '</span><h3>' + esc(p.title) + '</h3><p>' + esc(p.summary) + '</p><span class="tl">Read ' + esc(p.readtime ? '\u00b7 ' + p.readtime : '') + '</span></a>').join('');
+    })
+    .catch(() => {});
+}
+</script>
+<footer class="ft">
+  <div class="wrap">
+    <div class="g">
+      <div class="brand">
+        <img src="assets/brand/logo-h-offwhite.svg" alt="Compositions" width="1279" height="138" loading="lazy">
+        <p class="desc">A Strategic Communications Firm</p>
+        <p class="pos">Helping Organizations Communicate Through Complexity</p>
       </div>
-      <div class="footer-cols">
-        <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="/work/">Work</a></li>
-            <li><a href="/believability/">Believability</a></li>
-            <li><a href="/ideas/">Ideas</a></li>
-            <li><a href="/about/">About</a></li>
-            <li><a href="/say-do-check/">Say/Do Check</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Connect</h4>
-          <ul>
-            <li><a href="/#start">Book a Consult</a></li>
-            <li><a href="/portfolio-request/">Request Dana's portfolio</a></li>
-            <li><a href="https://www.linkedin.com/in/danamiddletonkc/" target="_blank" rel="noopener">LinkedIn</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="/privacy/">Privacy</a></li>
-            <li><a href="/terms/">Terms</a></li>
-            <li><a href="/disclaimer/">Disclaimer</a></li>
-            <li><a href="/accessibility/">Accessibility</a></li>
-          </ul>
-        </div>
+      <div class="cols">
+        <div><h4>Explore</h4><ul><li><a href="services.html">How We Help</a></li><li><a href="leaders.html">Leaders & Managers</a></li><li><a href="work.html">Work</a></li><li><a href="ideas.html">Ideas</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div><h4>Connect</h4><ul><li><a href="contact.html">Start a Conversation</a></li><li><a href="contact.html?start=portfolio">Request the Portfolio</a></li><li><a href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">LinkedIn</a></li><li><a href="mailto:dana@compositionsadvisory.com">Email</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="accessibility.html">Accessibility</a></li></ul></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>Compositions | Strategic Communications Firm</span>
-      <span>&copy; 2026 Compositions. All rights reserved.</span>
-    </div>
+    <div class="base"><span>&copy; 2027 Compositions. All rights reserved.</span><span>Compositions, A Strategic Communications Firm</span></div>
   </div>
 </footer>
-
-<button class="back-to-top" id="backToTop" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<script src="/assets/site.js"></script>
-
-<script>
-/* Articles are fetched live from GitHub _posts and published via Decap CMS at /admin/ */
-var GITHUB_USER = 'dana788', GITHUB_REPO = 'compositions-site', POSTS_PATH = '_posts';
-var API_BASE = 'https://api.github.com/repos/' + GITHUB_USER + '/' + GITHUB_REPO + '/contents/' + POSTS_PATH;
-var RAW_BASE = 'https://raw.githubusercontent.com/' + GITHUB_USER + '/' + GITHUB_REPO + '/main/' + POSTS_PATH;
-var allPosts = [], activeFilter = 'all';
-var grid = document.getElementById('articleGrid');
-var tabs = document.querySelectorAll('.filter-tab');
-
-function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-
-function parseFrontmatter(text) {
-  var m = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  var meta = {};
-  if (!m) return { meta: meta };
-  m[1].split(/\r?\n/).forEach(function (line) {
-    var sep = line.indexOf(':');
-    if (sep === -1) return;
-    meta[line.slice(0, sep).trim()] = line.slice(sep + 1).trim().replace(/^["']|["']$/g, '');
-  });
-  return { meta: meta };
-}
-
-function renderCard(p) {
-  var a = document.createElement('a');
-  a.className = 'article-card';
-  a.href = '/post.html?slug=' + encodeURIComponent(p.slug);
-  a.innerHTML = '<span class="cat-tag">' + esc(p.category || 'Ideas') + '</span>' +
-    '<h3>' + esc(p.title || 'Untitled') + '</h3>' +
-    '<p class="desc">' + esc(p.summary) + '</p>' +
-    '<div class="card-foot"><span class="read-link">Read <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="read-time">' + esc(p.readtime) + '</span></div>';
-  return a;
-}
-
-function renderEmpty(msg) {
-  var d = document.createElement('div');
-  d.className = 'empty-state';
-  d.innerHTML = '<h3>' + esc(msg) + '</h3><p>New pieces are published as the pattern is worth naming. Add your email below to be told when the next one is ready.</p>';
-  return d;
-}
-
-function displayPosts() {
-  grid.innerHTML = '';
-  var list = activeFilter === 'all' ? allPosts : allPosts.filter(function (p) { return p.category === activeFilter; });
-  if (!list.length) { grid.appendChild(renderEmpty(activeFilter === 'all' ? 'No pieces published yet.' : 'No pieces in "' + activeFilter + '" yet.')); return; }
-  list.forEach(function (p) { grid.appendChild(renderCard(p)); });
-}
-
-async function loadPosts() {
-  try {
-    var res = await fetch(API_BASE);
-    if (!res.ok) throw new Error('Could not reach posts folder.');
-    var files = await res.json();
-    var md = files.filter(function (f) { return f.name.endsWith('.md'); });
-    if (!md.length) { grid.innerHTML = ''; grid.appendChild(renderEmpty('No pieces published yet.')); return; }
-    var posts = await Promise.all(md.map(async function (f) {
-      var raw = await fetch(RAW_BASE + '/' + f.name);
-      var meta = parseFrontmatter(await raw.text()).meta;
-      return { slug: f.name.replace(/\.md$/, ''), title: meta.title || '', date: meta.date || '', category: meta.category || '', readtime: meta.readtime || '', summary: meta.summary || '' };
-    }));
-    posts.sort(function (a, b) { return new Date(b.date) - new Date(a.date); });
-    allPosts = posts;
-    displayPosts();
-  } catch (err) {
-    grid.innerHTML = '';
-    grid.appendChild(renderEmpty('Pieces could not be loaded right now.'));
-    console.error('Post load error:', err);
-  }
-}
-
-tabs.forEach(function (t) {
-  t.addEventListener('click', function () {
-    tabs.forEach(function (o) { o.classList.remove('active'); });
-    t.classList.add('active');
-    activeFilter = t.dataset.filter;
-    displayPosts();
-  });
-});
-var initial = new URLSearchParams(window.location.search).get('filter');
-if (initial) {
-  var match = Array.prototype.filter.call(tabs, function (t) { return t.dataset.filter === initial; })[0];
-  if (match) { tabs.forEach(function (o) { o.classList.remove('active'); }); match.classList.add('active'); activeFilter = initial; }
-}
-loadPosts();
-
-/* Notify form (Netlify) */
-document.getElementById('notifyForm').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var f = e.target;
-  fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() })
-    .then(function (r) { if (!r.ok) throw new Error('bad'); f.style.display = 'none'; document.getElementById('notifyOk').classList.add('show'); })
-    .catch(function () { document.getElementById('notifyOk').textContent = 'That did not go through. Please try again.'; document.getElementById('notifyOk').classList.add('show'); });
-});
-</script>
+<button class="totop" aria-label="Back to top"><svg width="14" height="16" viewBox="0 0 14 16" fill="none" aria-hidden="true"><path d="M7 15V2M1 7l6-6 6 6" stroke="currentColor" stroke-width="1.5"/></svg></button>
+<script src="assets/site.js"></script>
 </body>
 </html>

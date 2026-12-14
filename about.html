@@ -1,273 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="index, follow">
-<title>About | Compositions</title>
-<meta name="description" content="Compositions is a Strategic Communications Firm for consequential organizational commitments, led by Dana Middleton.">
-<link rel="canonical" href="https://compositionsadvisory.com/about/">
-<meta property="og:title" content="About | Compositions">
-<meta property="og:description" content="Compositions is a Strategic Communications Firm for consequential organizational commitments, led by Dana Middleton.">
-<meta property="og:image" content="https://compositionsadvisory.com/assets/og-image.png">
-<meta property="og:url" content="https://compositionsadvisory.com/about/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Dana Middleton | Compositions</title>
+<meta name="description" content="Dana Middleton is a strategic communications leader with more than 20 years of experience helping organizations communicate through complexity.">
+<meta name="author" content="Dana Middleton">
+<link rel="canonical" href="https://compositionsadvisory.com/about">
+<meta name="theme-color" content="#272727">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Compositions">
+<meta property="og:title" content="About Dana Middleton | Compositions">
+<meta property="og:description" content="Dana Middleton is a strategic communications leader with more than 20 years of experience helping organizations communicate through complexity.">
+<meta property="og:url" content="https://compositionsadvisory.com/about">
+<meta property="og:image" content="https://compositionsadvisory.com/assets/og/og-about.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Compositions. Helping Organizations Communicate Through Complexity.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" href="/assets/logo-square-color.png">
-<link rel="apple-touch-icon" href="/assets/logo-square-color.png">
+<meta name="twitter:title" content="About Dana Middleton | Compositions">
+<meta name="twitter:description" content="Dana Middleton is a strategic communications leader with more than 20 years of experience helping organizations communicate through complexity.">
+<meta name="twitter:image" content="https://compositionsadvisory.com/assets/og/og-about.png">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
-
-<style>
-.name-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-.name-grid .photo-frame { aspect-ratio: 4 / 5; }
-.name-def { margin-top: 8px; }
-.name-def p { font-size: 1.02rem; line-height: 1.85; color: #444; padding: 18px 0; border-top: 1px solid var(--border); }
-.name-def p:last-child { border-bottom: 1px solid var(--border); }
-.name-def b { font-family: var(--font-display); font-weight: 600; color: var(--charcoal); }
-.teach-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--border); border: 1px solid var(--border); margin-top: 56px; }
-.teach-card { background: var(--white); padding: 30px 28px; }
-.teach-card h3 { font-size: 1.1rem; color: var(--charcoal); line-height: 1.4; }
-.teach-card p { margin-top: 10px; font-size: 0.9rem; line-height: 1.7; color: var(--text-sec); }
-.wmt { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--border); border: 1px solid var(--border); margin-top: 2px; }
-.wmt > div { background: var(--white); padding: 28px; }
-.wmt h3 { font-size: 1.5rem; color: var(--charcoal); }
-.wmt p { margin-top: 10px; font-size: 0.92rem; line-height: 1.7; color: var(--text-sec); }
-@media (max-width: 900px) { .name-grid { grid-template-columns: 1fr; gap: 36px; } .teach-grid { grid-template-columns: 1fr; } .wmt { grid-template-columns: 1fr; } }
-
-.method-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 6px; align-items: center; margin-top: 8px; }
-.method-row span { font-family: var(--font-display); font-weight: 500; font-size: clamp(1rem, 2vw, 1.3rem); color: rgba(255,255,255,0.35); transition: color 0.5s ease; }
-.method-row span.lit { color: var(--teal-light); }
-.method-row i { font-style: normal; color: rgba(255,255,255,0.2); }
-
-.dana-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: start; }
-.dana-grid h2 { font-size: clamp(1.6rem, 2.8vw, 2.2rem); color: var(--charcoal); line-height: 1.3; }
-.dana-title { margin-top: 14px; font-size: 0.82rem; letter-spacing: 0.04em; color: var(--text-sec); line-height: 1.7; }
-.cred-list { margin-top: 28px; display: flex; flex-direction: column; gap: 10px; }
-.cred-list li { font-size: 0.9rem; color: var(--charcoal); padding-left: 18px; position: relative; }
-.cred-list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 8px; height: 1.5px; background: var(--teal); }
-.dana-copy p { font-size: 1.02rem; line-height: 1.85; color: #444; }
-.dana-copy p + p { margin-top: 20px; }
-.dana-copy .pull { font-family: var(--font-display); font-weight: 500; font-size: 1.25rem; line-height: 1.5; color: var(--charcoal); }
-@media (max-width: 900px) { .dana-grid { grid-template-columns: 1fr; gap: 32px; } }
-.lens-pills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 8px; }
-.lens-pills span { border: 1px solid var(--border); background: var(--white); padding: 11px 20px; font-size: 0.86rem; color: var(--charcoal); transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease; cursor: default; }
-.lens-pills span:hover { transform: translateY(-2px); border-color: var(--teal); background: #F3FAFB; }
-.portfolio-link { max-width: 640px; margin: 0 auto; text-align: center; }
-.portfolio-link p { margin-top: 14px; color: var(--text-sec); line-height: 1.8; font-size: 0.98rem; }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;600&family=Poppins:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Compositions", "description": "A Strategic Communications Firm. Helping Organizations Communicate Through Complexity.", "url": "https://compositionsadvisory.com", "logo": "https://compositionsadvisory.com/assets/brand/icon-512.png", "email": "dana@compositionsadvisory.com", "areaServed": "Worldwide", "sameAs": ["https://www.linkedin.com/in/danamiddletonkc"]}</script>
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav solid" id="siteNav" aria-label="Primary">
-  <a href="/" class="logo-mark" aria-label="Compositions home">
-    <img src="/assets/Compositions-Off-White-Horizontal.png" alt="Compositions" class="logo-on-dark">
-    <img src="/assets/Compositions-Accent-Horizontal.png" alt="Compositions" class="logo-on-light">
-  </a>
-  <div class="nav-links">
-    <a href="/work/" class="nav-link">Work</a>
-    <a href="/believability/" class="nav-link">Believability</a>
-    <a href="/ideas/" class="nav-link">Ideas</a>
-    <a href="/about/" class="nav-link active" aria-current="page">About</a>
-    <a href="/say-do-check/" class="nav-link">Say/Do Check</a>
-    <a href="/#start" class="btn btn-teal nav-cta">Book a Consult</a>
+<body class="light-top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="index.html" aria-label="Compositions home">
+      <img class="lg-l" src="assets/brand/logo-h-offwhite.svg" alt="Compositions" width="1279" height="138">
+      <img class="lg-d" src="assets/brand/logo-h-graphite.svg" alt="Compositions" width="1279" height="138">
+    </a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav id="nav" aria-label="Main"><a href="services.html">How We Help</a><a href="leaders.html">Leaders & Managers</a><a href="work.html">Work</a><a href="ideas.html">Ideas</a><a href="about.html" aria-current="page">About</a><a class="btn" href="contact.html">Start a conversation</a></nav>
   </div>
-  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
-</nav>
-
-<div class="mobile-menu" id="mobileMenu">
-  <a href="/work/">Work</a>
-  <a href="/believability/">Believability</a>
-  <a href="/ideas/">Ideas</a>
-  <a href="/about/">About</a>
-  <a href="/say-do-check/">Say/Do Check</a>
-  <a href="/#start">Book a Consult</a>
-</div>
-
+</header>
 <main id="main">
-
-<section class="page-hero bg-offwhite">
-  <div class="wrap">
-    <p class="eyebrow">About</p>
-    <h1>Compositions is a Strategic Communications Firm.</h1>
-    <p class="support">The firm specializes in consequential organizational commitments: mission and values, culture and workforce, brand and customer promise, strategic change and transformation, and social impact. Communication is central in each. The outcome also depends on the conditions around it, like leadership, day-to-day practice, what people experience, and the evidence.</p>
+<section class="about-hero">
+  <div class="ph sharpen"><img src="assets/img/dana-glasses-800.webp" srcset="assets/img/dana-glasses-800.webp 800w, assets/img/dana-glasses-1600.webp 1122w" sizes="(max-width:860px) 100vw, 46vw" alt="Dana Middleton, smiling, in glasses and a white sweater" width="660" height="825" fetchpriority="high"></div>
+  <div class="tx">
+    <span class="label rise">About</span>
+    <h1 class="op-h lines"><span class="ln"><span>Dana</span></span> <span class="ln"><span>Middleton</span></span></h1>
+    <p class="title rise d1">Strategic Communications Advisor &amp; Principal, Compositions</p>
+    <blockquote class="rise d2">I help organizations communicate through complexity and connect what they say to what people experience.</blockquote>
   </div>
 </section>
 
-<!-- THE NAME -->
-<section class="bg-white">
-  <div class="wrap">
-    <div class="name-grid reveal">
-      <div class="photo-frame has-image" role="img" aria-label="An abstract still-life arrangement of stone, glass, and paper forms with a subtle geometric overlay, showing how distinct parts compose into a whole">
-        <img class="parallax-target" data-base-scale="1.5" src="/assets/photography/graphic-geometry.png" alt="" loading="lazy">
-      </div>
-      <div>
-        <p class="eyebrow">The Name</p>
-        <h2 style="font-size:clamp(1.6rem,2.8vw,2.2rem);color:var(--charcoal);line-height:1.3;">A composition is a piece of writing. It is also an arrangement of parts into a whole.</h2>
-        <div class="name-def" style="margin-top:28px;">
-          <p><b>Words.</b> What an organization says, promises, and commits to.</p>
-          <p><b>Made True.</b> The arrangement of decisions, resources, authority, and day-to-day practice that decides whether those words become fact.</p>
-        </div>
-        <p style="margin-top:22px;font-size:0.98rem;line-height:1.85;color:#444;">Compositions treats these as one discipline. A promise is not made true by being well written. It is made true by what surrounds it.</p>
-      </div>
-    </div>
-    <div class="teach-grid reveal">
-      <div class="teach-card"><h3>Distinct does not mean disconnected.</h3><p>Culture, brand, leadership, and measurement each keep their own boundaries. The work is governing how a decision in one affects a commitment carried in another.</p></div>
-      <div class="teach-card"><h3>Good parts do not guarantee a coherent whole.</h3><p>Every function can be competent and the organization can still contradict itself when those parts are managed independently.</p></div>
-      <div class="teach-card"><h3>Boundaries create clarity.</h3><p>Healthy lines clarify who is responsible. The problem is rarely that boundaries exist. It is that no one is looking across them.</p></div>
-    </div>
-    <div class="human-copy reveal" style="text-align:center;margin-top:64px;">
-      <p class="eyebrow center">The Composition Principle</p>
-      <p class="human-quote" style="max-width:760px;margin:0 auto;">The quality of the parts matters. But the arrangement governs what the whole becomes.</p>
-    </div>
+<div class="page"><div class="band-label" aria-hidden="true"><span>About</span></div>
+<section class="pad side-pad" aria-labelledby="why-h"><div class="wrap intro2">
+  <div class="a"><span class="label rise">Why this work</span><h2 id="why-h" class="h2 lines"><span class="ln"><span>Communication</span></span> <span class="ln"><span>doesn't reach</span></span> <span class="ln"><span>everyone in the</span></span> <span class="ln"><span>same way.</span></span></h2></div>
+  <div class="b">
+    <p class="lead rise">I have spent more than 20 years helping organizations communicate through growth, change, culture, mission-driven work and complex enterprise initiatives.</p>
+    <p class="rise d1">My work brings together strategic leadership and hands-on practice. I advise executives, develop communication strategies, write and shape important messages, prepare leaders and managers, and help organizations understand how well their communications are working.</p>
+    <p class="rise d1">My doctoral studies in social epidemiology and my work in health education and learning design shape how I approach it. I consider who needs the information, what affects their understanding and who may be missed by an approach that seems to work well overall.</p>
+    <p class="rise d2">Sometimes the message is the problem. Sometimes the message is revealing the problem. Knowing the difference tells me what the situation actually needs: stronger communication, better preparation or clearer decisions.</p>
+    <p class="rise d2">I established Compositions to bring that experience, judgment and craft to organizations navigating complexity. My work is more than campaigns. It's words made true.</p>
+  </div>
+</div></section>
+
+<section class="linen pad side-pad" aria-labelledby="exp-h"><div class="wrap">
+  <div class="intro2"><div class="a"><span class="label rise">What shapes my judgment</span><h2 id="exp-h" class="h3 lines"><span class="ln"><span>An interdisciplinary perspective.</span></span> <span class="ln"><span>A communications practice.</span></span></h2></div>
+  <div class="b rise d1"><span class="label" style="margin-bottom:6px">Applied expertise</span><div class="chips2"><span>Health education</span><span>Marketing and communications</span><span>Corporate social impact</span></div></div></div>
+  <div class="found"><div class="rise d0"><h3>Social epidemiology</h3><p>Understanding how people experience the same organization differently, and what the evidence can reveal about those differences.</p></div><div class="rise d1"><h3>Organizational effectiveness</h3><p>Recognizing how leadership, roles, processes and working conditions affect whether communication works.</p></div><div class="rise d2"><h3>Learning and creative design</h3><p>Turning complex information into experiences, messages and practical resources people can understand and use.</p></div></div>
+  <div class="rise" style="margin-top:40px"><span class="label" style="margin-bottom:6px">The work itself</span><div class="chips2"><span>Internal communications</span><span>Executive communications</span><span>Change communications</span><span>Leader and manager communication</span><span>Culture and employee experience</span><span>Employer brand</span></div></div>
+</div></section>
+
+<section class="dark side-pad" aria-label="Working together">
+  <div class="photo-band"><img data-px="0.12" src="assets/img/dana-collab-1600.webp" srcset="assets/img/dana-collab-800.webp 800w, assets/img/dana-collab-1600.webp 1600w" sizes="100vw" alt="Dana Middleton reviewing layouts with a colleague at a worktable" loading="lazy" decoding="async"></div>
+  <div class="wrap pad-s">
+    <blockquote class="lines collab-q"><span class="ln"><span>Good communication is more</span></span> <span class="ln"><span>than finding the right words.</span></span></blockquote>
+    <p class="rise d1" style="color:#CFCCC6;max-width:34em;margin-top:24px">It is understanding what people need from those words, and what has to support them for the communication to work.</p>
   </div>
 </section>
 
-<!-- THE METHOD -->
-<section class="bg-charcoal">
-  <div class="wrap" style="text-align:center;max-width:900px;">
-    <div class="reveal">
-      <p class="eyebrow on-dark center">The Method</p>
-      <h2 style="color:var(--white);font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.35;">The Composition Method begins with the problem to solve, not a deliverable.</h2>
-      <p style="margin-top:18px;color:rgba(255,255,255,0.62);line-height:1.85;">Every engagement moves through the same eight stages. The method stays constant. The depth changes.</p>
-    </div>
-    <div class="method-row reveal" id="methodRow" style="margin-top:40px;"><span>Frame</span><i>&rarr;</i><span>Gather</span><i>&rarr;</i><span>Arrange</span><i>&rarr;</i><span>Compose</span><i>&rarr;</i><span>Proof</span><i>&rarr;</i><span>Release</span><i>&rarr;</i><span>Read</span><i>&rarr;</i><span>Refine</span></div>
-    <div class="reveal" style="margin-top:40px;"><a href="/work/#method" class="btn btn-ghost">See each stage <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-  </div>
-</section>
+<section class="pad side-pad" aria-labelledby="name-h"><div class="wrap intro2">
+  <div class="a"><span class="label rise">The name</span><h2 id="name-h" class="h2 lines"><span class="ln"><span>Why</span></span> <span class="ln"><span>Compositions?</span></span></h2></div>
+  <div class="b"><p class="lead rise">A composition is both something written and something arranged.</p><p class="rise d1">The name reflects how I approach communication. The words matter, and so does the relationship between the message, the people receiving it and the organization behind it. When those work together, communication becomes clearer, more meaningful and more useful.</p></div>
+</div></section>
 
-<!-- DANA -->
-<section class="bg-offwhite">
-  <div class="wrap dana-grid reveal">
-    <div>
-      <p class="eyebrow">Dana Middleton</p>
-      <h2>The person who frames the problem, shapes the strategy, and stands behind the recommendation.</h2>
-      <p class="dana-title">Dana Middleton, Strategic Communications Advisor &amp; Principal, Compositions</p>
-      <ul class="cred-list">
-        <li>20+ years in strategic communications, brand architecture, culture, and impact measurement</li>
-        <li>Global enterprise leadership, with roles in marketing agency and health-system organizations</li>
-        <li>Master's, Instructional Design</li>
-        <li>PCM, American Marketing Association</li>
-        <li>Level C Brand Strategist</li>
-      </ul>
+<section class="pad-s side-pad" aria-label="Guiding questions"><div class="wrap">
+  <span class="label rise">Two questions behind the work</span>
+  <div class="qs">
+    <div class="rise"><span class="label">One</span><p>What makes a promise worth believing?</p></div>
+    <div class="rise d1"><span class="label">Two</span><p>What will garner meaningful participation?</p></div>
+  </div>
+  <p class="rise d2" style="margin-top:32px;max-width:40em">I explore these questions through my strategic communications practice and my writing on Believability, which looks at the relationship between words, actions, evidence and the choices people are able to make. <a class="tl" href="ideas.html#believability">Explore my writing <svg class="ar" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M0 6h14M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a></p>
+</div></section>
+</div>
+<div class="pre-invite" aria-hidden="true"><img data-px="0.1" src="assets/img/lobby-motion-1600.webp" srcset="assets/img/lobby-motion-800.webp 800w, assets/img/lobby-motion-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>
+<section class="invite pad " aria-labelledby="inv-h">
+  <div class="wrap grid">
+    <div class="t">
+      <span class="label rise">Where to begin</span>
+      <h2 id="inv-h" class="h2 lines"><span class="ln"><span>I'd welcome the conversation.</span></span></h2>
+      <p class="note rise d1">If your organization is navigating change, communicating an important priority or looking for experienced strategic communications support, I'd welcome the chance to understand what you're working through. I read every inquiry and respond personally.</p>
+      <div class="btns rise d2"><a class="btn" href="contact.html">Start a conversation <svg class="ar" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M0 6h14M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
     </div>
-    <div class="dana-copy">
-      <p class="pull">Dana helps organizations communicate through complexity and operationalize what they promise. Her work is more than campaigns. It is words made true.</p>
-      <p>When you work with Compositions, you work directly with her, not a rotating team once the engagement begins.</p>
-      <p>She has spent two decades watching the same pattern repeat: leadership makes a promise in good faith, funds it seriously, communicates it well, and the organization still cannot deliver on it. Culture initiatives that never fully land. Brand promises the front line cannot keep. Transformations announced twice. The fix everyone reached for was more communication, and it was rarely the whole answer.</p>
-      <p>That pattern pulled her across disciplines most organizations keep separate. Strategic communications and brand architecture remain her deepest expertise, sharpened by organizational development, culture integration, impact measurement, instructional design, and social epidemiology, the study of how the conditions around a population shape what happens to it. Applied to an organization, it asks a useful question: what are the conditions around this commitment, and are they helping it perform?</p>
+    <div class="ways">
+      <a class="way rise" href="contact.html?start=clarity"><span class="label">For an important message or decision</span><h3>Message &amp; Decision Clarity Session</h3><p>Work through what needs to be said, what people need to understand and what questions still need answers.</p></a>
+      <a class="way rise d1" href="contact.html?start=review"><span class="label">For a clear view of what's working</span><h3>Communications Review</h3><p>Understand how well your communications are working, who may be missed and what to improve first.</p></a>
     </div>
   </div>
 </section>
-
-<!-- LENS -->
-<section class="bg-white" style="padding:84px 32px;">
-  <div class="wrap">
-    <div class="section-head reveal" style="margin-bottom:36px;">
-      <p class="eyebrow center">The Interdisciplinary Lens</p>
-      <h2>One lens, built from seven disciplines organizations usually keep apart.</h2>
-    </div>
-    <div class="lens-pills reveal">
-      <span>Strategic &amp; Integrated Communications</span>
-      <span>Brand Strategy &amp; Architecture</span>
-      <span>Organizational Development</span>
-      <span>Culture Integration</span>
-      <span>Impact &amp; Outcomes Measurement</span>
-      <span>Social Epidemiology</span>
-      <span>Instructional Design &amp; Capability Development</span>
-    </div>
-  </div>
-</section>
-
-<!-- PORTFOLIO -->
-<section class="bg-offwhite" style="padding:88px 32px;">
-  <div class="wrap portfolio-link reveal">
-    <p class="eyebrow center">Want the Longer View?</p>
-    <h2 style="font-size:clamp(1.4rem,2.5vw,1.9rem);color:var(--charcoal);line-height:1.35;">Dana's portfolio is available on request.</h2>
-    <p>Share your name, email, and organization. Dana reviews each request and sends access personally.</p>
-    <div style="margin-top:26px;"><a href="/portfolio-request/" class="btn btn-ghost-dark">Request the portfolio <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-  </div>
-</section>
-
-<section class="bg-charcoal cta-band">
-  <div class="wrap reveal">
-    <p class="eyebrow on-dark center">Book a Consult</p>
-    <h2>Bring the commitment that is not landing the way you expected.</h2>
-    <div class="cta-row">
-      <a href="/#start" class="btn btn-teal">Book a Consult <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a href="/say-do-check/" class="btn btn-ghost">Take the Say/Do Check</a>
-    </div>
-  </div>
-</section>
-
 </main>
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div>
-        <a href="/" class="footer-brand" aria-label="Compositions home">
-          <img src="/assets/Compositions-Off-White-Horizontal.png" alt="Compositions">
-        </a>
-        <p class="footer-sign">Words. Made True.</p>
-        <p class="footer-tag">A Strategic Communications Firm for consequential organizational commitments.</p>
+<footer class="ft">
+  <div class="wrap">
+    <div class="g">
+      <div class="brand">
+        <img src="assets/brand/logo-h-offwhite.svg" alt="Compositions" width="1279" height="138" loading="lazy">
+        <p class="desc">A Strategic Communications Firm</p>
+        <p class="pos">Helping Organizations Communicate Through Complexity</p>
       </div>
-      <div class="footer-cols">
-        <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="/work/">Work</a></li>
-            <li><a href="/believability/">Believability</a></li>
-            <li><a href="/ideas/">Ideas</a></li>
-            <li><a href="/about/">About</a></li>
-            <li><a href="/say-do-check/">Say/Do Check</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Connect</h4>
-          <ul>
-            <li><a href="/#start">Book a Consult</a></li>
-            <li><a href="/portfolio-request/">Request Dana's portfolio</a></li>
-            <li><a href="https://www.linkedin.com/in/danamiddletonkc/" target="_blank" rel="noopener">LinkedIn</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="/privacy/">Privacy</a></li>
-            <li><a href="/terms/">Terms</a></li>
-            <li><a href="/disclaimer/">Disclaimer</a></li>
-            <li><a href="/accessibility/">Accessibility</a></li>
-          </ul>
-        </div>
+      <div class="cols">
+        <div><h4>Explore</h4><ul><li><a href="services.html">How We Help</a></li><li><a href="leaders.html">Leaders & Managers</a></li><li><a href="work.html">Work</a></li><li><a href="ideas.html">Ideas</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div><h4>Connect</h4><ul><li><a href="contact.html">Start a Conversation</a></li><li><a href="contact.html?start=portfolio">Request the Portfolio</a></li><li><a href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">LinkedIn</a></li><li><a href="mailto:dana@compositionsadvisory.com">Email</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="accessibility.html">Accessibility</a></li></ul></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>Compositions | Strategic Communications Firm</span>
-      <span>&copy; 2026 Compositions. All rights reserved.</span>
-    </div>
+    <div class="base"><span>&copy; 2027 Compositions. All rights reserved.</span><span>Compositions, A Strategic Communications Firm</span></div>
   </div>
 </footer>
-
-<button class="back-to-top" id="backToTop" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<script src="/assets/site.js"></script>
-
-<script>
-(function () {
-  var row = document.getElementById('methodRow');
-  var spans = document.querySelectorAll('#methodRow span');
-  if (!row) return;
-  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { spans.forEach(function (s) { s.classList.add('lit'); }); return; }
-  var o = new IntersectionObserver(function (es) {
-    es.forEach(function (e) {
-      if (e.isIntersecting) { spans.forEach(function (s, i) { setTimeout(function () { s.classList.add('lit'); }, i * 220); }); o.unobserve(e.target); }
-    });
-  }, { threshold: 0.6 });
-  o.observe(row);
-})();
-</script>
+<button class="totop" aria-label="Back to top"><svg width="14" height="16" viewBox="0 0 14 16" fill="none" aria-hidden="true"><path d="M7 15V2M1 7l6-6 6 6" stroke="currentColor" stroke-width="1.5"/></svg></button>
+<script src="assets/site.js"></script>
 </body>
 </html>
