@@ -579,3 +579,17 @@ h2.label{font-size:12px;margin-bottom:22px}
 .tl.on-sage{color:var(--ow);border-bottom-color:var(--lg)}
 @media(max-width:1000px){.found.four{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.found.four,.qs2{grid-template-columns:1fr}}
+
+/* About v3.1: question sequence, footer line weight */
+.qs3{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));row-gap:clamp(36px,5vw,64px);margin-top:8px}
+.qs3 .q{grid-column:1/9;display:grid;grid-template-columns:auto 1fr;column-gap:clamp(18px,2vw,32px);align-items:start;padding-top:24px;border-top:1px solid rgba(183,193,181,.4)}
+.qs3 .q2{grid-column:5/13}
+.qs3 .qn{font:300 clamp(40px,4vw,64px)/.82 var(--head);color:var(--lg)}
+.qs3 p{font:600 clamp(30px,3.3vw,52px)/1.02 var(--head);text-transform:uppercase;color:var(--ow);margin:0;max-width:13em}
+@media(max-width:860px){.qs3 .q,.qs3 .q2{grid-column:1/-1}}
+.ft .pos{font-weight:500;letter-spacing:.03em}
+.belief .qs3{margin-top:28px}
+.belief .qs3 ~ .hair{margin-top:clamp(48px,6vw,80px)}
+.belief .qs3 ~ .wmt{font-size:clamp(26px,2.6vw,40px);margin-top:0;letter-spacing:.08em}
+.belief .qs3 ~ .bel-p{margin-top:18px}
+.qs3 .q{grid-template-columns:clamp(52px,5.4vw,88px) 1fr}
