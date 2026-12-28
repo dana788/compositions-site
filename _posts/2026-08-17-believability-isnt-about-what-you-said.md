@@ -1,7 +1,7 @@
 ---
 title: Believability Isn't About What You Said
 date: 2026-08-17T10:52:00.000-05:00
-category: Communications and Credibility
+category: Did It Hold?
 readtime: 6 min
 summary: We don't believe people because of what they promise. We believe them
   based on what they do when honoring that promise gets difficult. Organizations

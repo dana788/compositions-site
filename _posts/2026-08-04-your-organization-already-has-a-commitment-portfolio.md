@@ -1,7 +1,7 @@
 ---
 title: Your Organization Already Has a Commitment Portfolio
 date: 2026-08-04T08:30:00.000-05:00
-category: Evidence, Investment, and Governance
+category: Managers in the Middle
 readtime: 8 Min Read
 summary: Most organizations manage culture, transformation, and workforce
   commitments separately, but employees experience them as one arrangement.

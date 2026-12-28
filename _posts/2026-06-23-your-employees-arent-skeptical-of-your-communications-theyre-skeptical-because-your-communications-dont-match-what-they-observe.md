@@ -1,7 +1,7 @@
 ---
 title: Your Employees Aren't Skeptical of Your Communications.
 date: 2026-06-23T11:22:00.000-05:00
-category: Communications and Credibility
+category: Did It Hold?
 readtime: 6 Min Read
 summary: Employees don't evaluate organizational communications against its
   craft. They measure it against the operating evidence they already hold. When
