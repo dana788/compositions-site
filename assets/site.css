@@ -602,3 +602,10 @@ h2.label{font-size:12px;margin-bottom:22px}
 .ways.steps .way:hover p,.ways.steps .way:hover .label{color:var(--st)}
 .frac-line{max-width:46em;margin:48px 0 0;padding-top:24px;border-top:1px solid var(--ls);color:var(--st);font-size:16px}
 .frac-line a{color:var(--ds);font-weight:500;text-underline-offset:3px}
+/* Ideas page: four questions on a light ground */
+.pillars.themes{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;border-top:2px solid var(--dc)}
+.pillars.themes li{color:var(--dc);border-bottom:1px solid var(--ls);padding:24px 0}
+.pillars.themes li:hover{color:var(--ds)}
+.pillars.themes li span{color:var(--st)}
+@media(max-width:1000px){.pillars.themes{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.pillars.themes{grid-template-columns:1fr}}
