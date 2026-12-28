@@ -10,7 +10,7 @@ summary: Employees don't evaluate organizational communications against its
   distance. Your Employees Aren't Skeptical of Your Communications. They're
   Skeptical Because Your Communications Don't Match What They Observe.
 ---
-In 2025, for the first time in the history of Edelman's annual Trust Barometer, trust in employers declined globally. The institution that held the highest trust ranking since 2021, ahead of government, media, and NGOs, dropped 3 points. Seventy-five percent of employees still trust their employer to do what is right. Twenty-five percent don't.
+In the 2025 Edelman Trust Barometer, trust in employers fell 3 points, to 75%. "My employer" is still the most trusted institution in the survey, but the direction has changed. Three in four employees still trust their employer to do what is right. One in four does not say the same.
 
 Taken together, those numbers may seem to warrant communications. The operating logic is nearly automatic: trust is declining, so more messaging. More transparency. More visible leadership. More authentic storytelling.
 
@@ -26,9 +26,9 @@ When an employee reads an internal communication about organizational values, th
 
 The Glassdoor review that doesn't reflect the employer brand: it is not a measurement problem. It is the evidence speaking at a higher volume than the communications.
 
-Gallup's 2025 State of the Global Workplace report found that global employee engagement fell to its lowest level since the pandemic: 21% of employees engaged worldwide, with disengagement costing the global economy approximately $10 trillion in lost productivity. That figure represents more than dissatisfied workers. It represents the aggregate cost of organizations asking their people to sustain commitment to conditions that the organization is not sustaining in return.
+Gallup's 2026 State of the Global Workplace report found that global employee engagement fell to 20% in 2025, down from 23% in 2022, the first time Gallup has recorded two consecutive years of decline. Gallup estimates that low engagement costs the global economy about $10 trillion in lost productivity, or 9% of global GDP. That figure represents more than dissatisfied workers. It represents the aggregate cost of organizations asking their people to sustain commitment to conditions that the organization is not sustaining in return.
 
-The specific pattern is instructive: engagement scores peaked in 2022 and 2023. They have declined in every subsequent year. In the same period, most large organizations increased their investment in employee communications: platforms, leadership visibility programs, culture campaigns, and values workshops. The investment went up. The belief did not.
+The specific pattern is instructive: engagement held at its peak in 2022 and 2023, then declined in each of the next two years. In the same period, many of the organizations I've worked with kept investing in employee communications: platforms, leadership visibility programs, culture campaigns, and values workshops. The investment continued. The belief did not follow.
 
 The pattern is worth noticing.
 
@@ -42,7 +42,7 @@ This body of operating evidence is not cynicism. It is organizational intelligen
 
 When an internal communication arrives, employees automatically run it against this record. Not deliberately, and not adversarially. It simply happens. The communication either confirms what the operating evidence says, or describes a version of organizational reality that the operating evidence cannot confirm. In the latter case, the communication produces skepticism regardless of its quality.
 
-This is why 68% of employees globally, in the [2025 Edelman Trust Barometer](https://www.edelman.com/trust/2025/trust-barometer), believe business leaders deliberately mislead them, a 12-point increase from 2021. The perception is almost certainly not accurate in most cases. Leaders are not, by and large, intentionally misleading their employees. But the gap between organizational communications and operating conditions can lead to a reading of deception even when deception is not the intent. The conditions are making the communications appear dishonest.
+This is why 68% of respondents to the [2025 Edelman Trust Barometer](https://www.edelman.com/trust/2025/trust-barometer) worry that business leaders deliberately mislead them. Across business leaders, government officials, and journalists, that worry has risen 11 points since 2021. The perception is almost certainly not accurate in most cases. Leaders are not, by and large, intentionally misleading their employees. But the gap between organizational communications and operating conditions can lead to a reading of deception even when deception is not the intent. The conditions are making the communications appear dishonest.
 
 ## Why Leadership Visibility Compounds the Problem
 
@@ -52,7 +52,7 @@ This investment in leadership presence makes intuitive sense. When what leaders 
 
 Leadership visibility without consistency between words and decisions does not repair trust. It can speed its decline. When employees receive more communications from a leadership team whose operating decisions regularly contradict those communications, the increased volume reads as evidence of the gap, not the resolution of it. The CEO's video message about organizational values lands differently after a budget decision that contradicted those values. The all-hands meeting about the importance of "our people" doesn't produce belief after the utilization targets that make the statement hard to believe.
 
-[Manager engagement data](https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx) from Gallup adds the mechanism layer. Manager engagement dropped nine points between 2022 and 2025, with the sharpest single-year decline occurring between 2024 and 2025, when it fell from 27% to 22%. Managers are the primary conduit through which organizational communications become lived experience for employees. When managers carry that contradiction, asked to communicate organizational commitments that the conditions of their own work do not confirm, the communications they deliver are filtered through that gap before they reach anyone on their team.
+[Manager engagement data](https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx) from Gallup's 2026 report adds the mechanism layer. Manager engagement dropped nine points between 2022 and 2025, with the sharpest single-year decline occurring between 2024 and 2025, when it fell from 27% to 22%. Managers are the primary conduit through which organizational communications become lived experience for employees. When managers carry that contradiction, asked to communicate organizational commitments that the conditions of their own work do not confirm, the communications they deliver are filtered through that gap before they reach anyone on their team.
 
 More leadership communication through that conduit does not close the gap. It adds volume to the signal that words and decisions don't match.
 
@@ -60,7 +60,7 @@ More leadership communication through that conduit does not close the gap. It ad
 
 Most organizational responses to trust and engagement data are communications investments: better platforms, more frequent touchpoints, more sophisticated content, more visible leadership. These are reasonable responses if the problem is the quality or reach of communications. They are expensive non-solutions if the problem is the distance between what the organization communicates and what its operating conditions can confirm.
 
-The data on this is consistent. In the four years since engagement levels peaked globally, communications investment across most mid-market organizations has grown rather than contracted. Belief has not kept pace.
+The pattern in my own work is consistent. Since engagement peaked, many organizations have kept investing in communications. Belief has not kept pace.
 
 What this pattern reveals is not that the communications investments were wrong. The execution was often fine. It reveals that they were designed to solve a different problem than the one producing the outcomes. You can close a communications gap by investing in communications. You cannot close a gap in the conditions the same way. When the source of skepticism is the distance between what organizational communications describes and what its operating evidence confirms, that source lies in the conditions, not the editing.
 
@@ -91,6 +91,6 @@ Did your organization's last communications push align with your operating decis
 
 Edelman. (2025). *2025 Edelman Trust Barometer*. Edelman.
 
-Gallup. (2025). *State of the global workplace: 2025 report*. Gallup Press.
+Gallup. (2026). *State of the global workplace: 2026 report*. Gallup Press.
 
-Gallup. (2024). *State of the global workplace: 2024 report*. Gallup Press.
+Gallup. (2025). *State of the global workplace: 2025 report*. Gallup Press.
