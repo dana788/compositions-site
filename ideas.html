@@ -97,7 +97,7 @@
   const grid = document.getElementById('posts');
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const meta = (t) => { const m = t.match(/^---\r?\n([\s\S]*?)\r?\n---/); const o = {}; if (!m) return o; let k = null; m[1].split(/\r?\n/).forEach((l) => { const i = l.indexOf(':'); if (i > 0 && /^[A-Za-z_]+$/.test(l.slice(0, i))) { k = l.slice(0, i); o[k] = l.slice(i + 1).trim().replace(/^["']|["']$/g, ''); } else if (k && /^\s+/.test(l)) { o[k] += ' ' + l.trim(); } }); return o; };
-  const SINCE = new Date('2026-12-01');
+  const SINCE = new Date('2026-01-01');
   const API = 'https://api.github.com/repos/dana788/compositions-site/contents/_posts';
   const RAW = 'https://raw.githubusercontent.com/dana788/compositions-site/main/_posts/';
   fetch(API).then((r) => { if (!r.ok) throw 0; return r.json(); })
