@@ -87,9 +87,9 @@ section{position:relative}
 .hero .sub{color:var(--st);max-width:31em;margin:0 0 34px}
 .hero .btns{display:flex;flex-wrap:wrap;gap:14px}
 .portrait{position:relative;justify-self:end;width:100%;max-width:470px}
-.portrait::before{content:"";position:absolute;left:-28px;top:28px;width:100%;height:100%;background:var(--gr)}
-.portrait::after{content:"";position:absolute;right:-20px;bottom:-20px;width:38%;height:22%;background:var(--ds)}
-.portrait img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1)}
+.portrait::before{content:"";position:absolute;left:-24px;top:24px;width:100%;height:100%;background:var(--li)}
+.portrait::after{content:"";position:absolute;left:-24px;bottom:-24px;width:34%;height:6px;background:var(--ds)}
+.portrait img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1);opacity:.86}
 
 /* Facts */
 .facts{border-top:2px solid var(--dc)}
@@ -102,7 +102,7 @@ section{position:relative}
 
 /* About */
 .about .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,112px)}
-.about h2{position:sticky;top:120px}
+.about h2{position:sticky;top:120px;font-size:clamp(36px,4vw,64px)}
 .brought{margin-top:46px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .brought div{background:var(--li);padding:22px 24px;font-size:15px;line-height:1.55}
 .brought div:first-child{grid-column:1/-1;background:var(--ds);color:var(--ow)}
@@ -173,6 +173,10 @@ section{position:relative}
 .cred li{font-size:14.5px;line-height:1.5;margin-bottom:14px;color:var(--gr)}
 .cred li b{display:block;font-weight:600;color:var(--dc)}
 .cred li span{color:var(--st);font-size:13.5px}
+.more{margin:28px 0 0}
+.contact a.firm{text-decoration:none;color:inherit;font-weight:600;transition:color .3s}
+.contact a.firm:hover,.contact a.firm:focus-visible{color:var(--lg)}
+.exp .more a{color:var(--lg)}
 
 /* Contact */
 .contact .wrap{position:relative;z-index:1;display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,112px)}
@@ -298,7 +302,7 @@ footer .mark svg{width:22px;height:auto}
     <div>
       <p class="lead rise">I have spent more than 20 years helping organizations communicate through complexity: growth, change, culture, mission-driven work, and enterprise initiatives. I advise executives and cross-functional leaders and stay close to the craft itself, from strategy and narrative to writing, production and facilitation.</p>
       <p class="rise d1">My work turns consequential priorities into shared understanding and coordinated action. That means working out who needs to understand a decision, what changes for different groups, how the message has to travel, and what leaders and managers need so they can carry it well.</p>
-      <p class="rise d1">My judgment draws on interdisciplinary foundations in social epidemiology, organizational effectiveness, and learning and creative design. My applied expertise includes health education, marketing and communications, and corporate social impact. Together they shape three questions in every assignment: what people need to understand, what influences their ability to act, and what can be made possible.</p>
+      <p class="rise d1">My judgment draws on interdisciplinary foundations in organizational effectiveness, social epidemiology, and learning and creative design. My applied expertise includes leadership development, marketing and communications, and corporate social impact. Together they shape three questions in every assignment: what people need to understand, what influences their ability to act, and what can be made possible.</p>
       <div class="brought">
         <div class="rise"><span class="k">Where I am most often brought in</span>An important change has to move across teams, functions, regions or brands without creating contradictory expectations.</div>
         <div class="rise d1"><span class="k">Executive clarity</span>Executives need clarity on what they can responsibly say when a decision is incomplete, sensitive or contested.</div>
@@ -318,33 +322,26 @@ footer .mark svg{width:22px;height:auto}
     </div>
 
     <div class="role rise">
-      <div><h3>Strategic Communications Advisor</h3><div class="org">Compositions, Kansas City, Missouri</div><span class="yr">October 2025–Present</span></div>
-      <ul><li>Advise organizational leaders on communications strategy, priorities, stakeholder needs, and what organizational complexity means for communication and implementation.</li><li>Lead communications planning, organizational narrative and integrated communications for enterprise change, brand integration and distributed workforces.</li></ul>
+      <div><h3>Strategic Communications Advisor</h3><div class="org">Compositions</div></div>
+      <ul><li>Advise organizational leaders on communications strategy, priorities, stakeholder needs, and what organizational complexity means for communication and implementation.</li></ul>
     </div>
     <div class="role rise">
-      <div><h3>Corporate Communications Consultant</h3><div class="org">Confidential client, global manufacturing organization</div><span class="yr">2026</span></div>
-      <ul><li>Supported an enterprise strategy campaign with a campaign assessment, narrative and theme options, leadership messaging and manager enablement materials.</li><li>Developed a newsroom-model content strategy, a people-leader communications hub and toolkits, and plans to reach frontline and production employees with limited digital access.</li></ul>
+      <div><h3>Global Director, Impact &amp; Culture</h3><div class="org">MMGY Global</div></div>
+      <ul><li>Developed an executive communications and issues-governance framework, adopted as organizational policy, and designed and delivered a global leadership learning intensive on it for the C-suite and Managing Directors.</li><li>Directed strategic and internal communications for organizational change, culture integration, leadership development, rebranding and employee engagement across 15 offices in six countries.</li></ul>
     </div>
     <div class="role rise">
-      <div><h3>Director of Communications &amp; Strategic Impact</h3><div class="org">Stevens Training &amp; Business Center (volunteer)</div><span class="yr">February 2026–Present</span></div>
-      <ul><li>Develop institutional communications strategy, brand positioning and messaging for a workforce and economic development nonprofit, and lead grant strategy and funding communications.</li></ul>
-    </div>
-    <div class="role rise">
-      <div><h3>Global Director, Impact &amp; Culture</h3><div class="org">MMGY Global, Kansas City, Missouri</div><span class="yr">April 2024–September 2025</span></div>
-      <ul><li>Developed an executive communications and issues-governance framework, adopted as organizational policy, and designed and delivered a global leadership learning intensive on it for the C-suite and Managing Directors.</li><li>Directed strategic and internal communications for organizational change, culture integration, leadership development, rebranding and employee engagement across 15 offices in six countries.</li><li>Developed employer brand, EVP and internal brand architecture. The CMO adopted the culture and impact narrative as a core theme of the Global Communications Strategy.</li></ul>
-    </div>
-    <div class="role rise">
-      <div><h3>Health &amp; Impact Communications Strategist</h3><div class="org">Independent Consultant</div><span class="yr">July 2022–April 2024</span></div>
+      <div><h3>Health &amp; Impact Communications Strategist</h3><div class="org">Consulting Practice</div></div>
       <ul><li>Developed communications strategies, executive messaging and learning solutions for healthcare, nonprofit and professional services clients, including a modular instructor-led learning system.</li></ul>
     </div>
     <div class="role rise">
-      <div><h3>Strategic &amp; Health Communications, Progressive Leadership Roles</h3><div class="org">Blue Cross and Blue Shield of Kansas City</div><span class="yr">June 2017–July 2022</span></div>
-      <ul><li>As Lead, Health Equity Integration, developed enterprise strategy, communications architecture, governance and stakeholder education connecting the commitment to care quality, value-based care and member experience.</li><li>Established a cross-functional integration council and wrote the organization's approved Statement of Commitment.</li><li>Translated complex benefits and enrollment requirements into presentations, educational programs and web-based learning.</li></ul>
+      <div><h3>Strategic &amp; Health Communications, Progressive Leadership Roles</h3><div class="org">Blue Cross and Blue Shield of Kansas City</div></div>
+      <ul><li>As Lead, Health Equity Integration, developed enterprise strategy, communications architecture, governance and stakeholder education connecting the commitment to care quality, value-based care and member experience.</li></ul>
     </div>
     <div class="role rise">
-      <div><h3>Brand Communications Strategist &amp; Consultant</h3><div class="org">Independent Practice</div><span class="yr">June 2012–July 2020</span></div>
+      <div><h3>Brand Communications Strategist &amp; Consultant</h3><div class="org">Consulting Practice</div></div>
       <ul><li>Developed brand identities, positioning, messaging architecture and executive content for nonprofit, healthcare, professional services and purpose-driven organizations.</li></ul>
     </div>
+    <p class="more rise"><a class="tl" href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">Full experience on LinkedIn <span class="ar" aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
 
@@ -376,8 +373,8 @@ footer .mark svg{width:22px;height:auto}
       <article class="case rise">
         <span class="n">04</span><span class="ctx">Frontline and manager communications</span>
         <h3>Reaching managers and frontline employees</h3>
-        <p>A global manufacturer needed to connect strategy to employees in very different work settings. I developed a newsroom-model content strategy, a people-leader hub and toolkits, and channels matched to how people actually work.</p>
-        <div class="shows"><b>What the record shows</b>Strategy, plans and work products developed with corporate communications, IT, HR and marketing partners.</div>
+        <p>A manufacturing organization needed its strategy to reach employees in offices, production facilities and frontline settings. I developed a content strategy, manager resources and channel plans matched to how people actually work.</p>
+        <div class="shows"><b>What the record shows</b>Strategy, plans and materials developed with communications, HR, IT and marketing partners.</div>
       </article>
       <article class="case rise d1">
         <span class="n">05</span><span class="ctx">Enterprise commitment</span>
@@ -415,12 +412,12 @@ footer .mark svg{width:22px;height:auto}
     <div class="capgrid">
       <div class="cap rise"><h3>Strategic &amp; Executive Communications</h3><ul><li>Executive Counsel</li><li>Organizational Narrative</li><li>Executive Writing and Speechwriting</li><li>Board Communications</li><li>Issues and Reputation</li></ul></div>
       <div class="cap rise d1"><h3>Internal Communications &amp; Change</h3><ul><li>Employee and Frontline Communications</li><li>Change Communications and Readiness</li><li>M&amp;A Integration</li><li>Leader and Manager Enablement</li><li>Culture and Employee Experience</li></ul></div>
-      <div class="cap rise d2"><h3>Brand, Marketing &amp; Stakeholder Engagement</h3><ul><li>Brand Strategy</li><li>Employer Brand and EVP</li><li>Content Strategy</li><li>Health Education and Communications</li><li>Corporate Social Impact</li></ul></div>
+      <div class="cap rise d2"><h3>Brand, Marketing &amp; Stakeholder Engagement</h3><ul><li>Brand Strategy</li><li>Employer Brand and EVP</li><li>Content Strategy</li><li>Health Marketing and Communications</li><li>Corporate Social Impact</li></ul></div>
       <div class="cap rise d3"><h3>Research, Learning &amp; AI-Enabled Practice</h3><ul><li>Stakeholder Research and Employee Listening</li><li>Measurement and Evaluation</li><li>Instructional Design and Facilitation</li><li>AI-Enabled Research with Human Review</li></ul></div>
     </div>
     <div class="found">
-      <div class="a rise"><span class="label">Interdisciplinary foundations</span><ul class="chips"><li>Social Epidemiology</li><li>Organizational Effectiveness</li><li>Learning and Creative Design</li></ul></div>
-      <div class="b rise d1"><span class="label">Applied expertise</span><ul class="chips"><li>Health Education</li><li>Health Marketing and Communications</li><li>Corporate Social Impact</li><li>Mission-Driven Initiatives</li></ul></div>
+      <div class="a rise"><span class="label">Interdisciplinary foundations</span><ul class="chips"><li>Organizational Effectiveness</li><li>Social Epidemiology</li><li>Learning and Creative Design</li></ul></div>
+      <div class="b rise d1"><span class="label">Applied expertise</span><ul class="chips"><li>Leadership Development</li><li>Health Marketing and Communications</li><li>Corporate Social Impact</li><li>Mission-Driven Initiatives</li></ul></div>
     </div>
   </div>
 </section>
@@ -430,21 +427,19 @@ footer .mark svg{width:22px;height:auto}
     <div class="rise"><h3>Education</h3><ul>
       <li><b>Doctoral studies, Public Health: Social Epidemiology</b><span>Capella University</span></li>
       <li><b>Master of Liberal Arts, Social Sciences &amp; Instructional Design</b><span>Baker University</span></li>
-      <li><b>Bachelor of Science, Public Health Education</b><span>Kaplan University</span></li>
     </ul></div>
     <div class="rise d1"><h3>Credentials</h3><ul>
       <li><b>Professional Certified Marketer (PCM)</b><span>American Marketing Association</span></li>
-      <li><b>Health Care Marketing, Communications &amp; Market Research</b><span>SHSMD</span></li>
-      <li><b>Social Impact &amp; Sustainability</b><span>University of Colorado</span></li>
       <li><b>Social Impact Leadership</b><span>Texas A&amp;M University</span></li>
     </ul></div>
-    <div class="rise d2"><h3>Board &amp; Professional Leadership</h3><ul>
+    <div class="rise d2"><h3>Board &amp; Volunteer Leadership</h3><ul>
       <li><b>Board Member</b><span>Stevens Training &amp; Business Center, 2026–Present</span></li>
+      <li><b>Director of Communications &amp; Strategic Impact (volunteer)</b><span>Stevens Training &amp; Business Center, 2026–Present</span></li>
       <li><b>Board Member &amp; Chair</b><span>AIGA Kansas City, 2023–2025</span></li>
       <li><b>Board Member &amp; Chair</b><span>Social Marketing Association of North America, 2022–2024</span></li>
-      <li><b>Lead, Social Inclusion Committee</b><span>Destinations International, 2024–2025</span></li>
     </ul></div>
   </div>
+  <div class="wrap"><p class="more rise"><a class="tl" href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">Education, credentials and service on LinkedIn <span class="ar" aria-hidden="true">&rarr;</span></a></p></div>
 </section>
 
 <section class="contact pad" id="contact">
@@ -454,18 +449,17 @@ footer .mark svg{width:22px;height:auto}
       <span class="label">Contact</span>
       <h2 class="h2 rise">Let's talk.</h2>
       <hr class="hair">
-      <p class="rise d1">I take on select contract, fractional, advisory and speaking work. Tell me a little about what you're working on.</p>
-      <div class="direct rise d2"><b>LinkedIn</b><a class="tl" href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">Connect with Me</a><b>Availability</b><span>Working virtually. Available in person.</span></div>
+      <p class="rise d1">I lead <a class="firm" href="https://compositionsadvisory.com/">Compositions</a>, a strategic communications firm for executives and People leaders facing consequential change. I also speak and write about communicating decisions and commitments. Tell me what's ahead, and we'll talk through what it will take to reach your objectives.</p>
+      <div class="direct rise d2"><b>LinkedIn</b><a class="tl" href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">Connect with Me</a><b>Availability</b><span>Based in Kansas City. Working with clients virtually and in person.</span></div>
     </div>
     <form class="form rise" name="dana-contact" method="POST" data-netlify="true" netlify-honeypot="website" action="thanks.html">
       <input type="hidden" name="form-name" value="dana-contact">
       <p class="hp"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
       <div class="fields">
         <label class="fld"><span>What brings you here?</span><select name="reason" id="reason">
-          <option value="contract">A contract or consulting opportunity</option>
-          <option value="fractional">A fractional role</option>
-          <option value="role">A leadership role</option>
-          <option value="speaking">Speaking, a workshop or a panel</option>
+          <option value="advisory">An advisory or consulting engagement</option>
+          <option value="fractional">Fractional communications leadership</option>
+          <option value="speaking">Speaking, a workshop, or a panel</option>
           <option value="other">Something else</option>
         </select></label>
         <div class="row">

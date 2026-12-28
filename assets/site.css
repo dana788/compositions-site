@@ -593,3 +593,25 @@ h2.label{font-size:12px;margin-bottom:22px}
 .belief .qs3 ~ .wmt{font-size:clamp(26px,2.6vw,40px);margin-top:0;letter-spacing:.08em}
 .belief .qs3 ~ .bel-p{margin-top:18px}
 .qs3 .q{grid-template-columns:clamp(52px,5.4vw,88px) 1fr}
+
+/* Closing steps (no links) and homepage fractional line, December 28, 2026 */
+.ways.steps .way{cursor:default}
+.ways.steps .way:before{display:none}
+.ways.steps .way:hover{color:inherit}
+.ways.steps .way:hover h3{color:var(--dc)}
+.ways.steps .way:hover p,.ways.steps .way:hover .label{color:var(--st)}
+.frac-line{max-width:46em;margin:48px 0 0;padding-top:24px;border-top:1px solid var(--ls);color:var(--st);font-size:16px}
+.frac-line a{color:var(--ds);font-weight:500;text-underline-offset:3px}
+/* Ideas page: four questions on a light ground */
+.pillars.themes{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;border-top:2px solid var(--dc)}
+.pillars.themes li{color:var(--dc);border-bottom:1px solid var(--ls);padding:24px 0}
+.pillars.themes li:hover{color:var(--ds)}
+.pillars.themes li span{color:var(--st)}
+@media(max-width:1000px){.pillars.themes{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.pillars.themes{grid-template-columns:1fr}}
+.home-q{margin-top:72px}
+.home-q .label{margin-bottom:18px}
+.home-q .pillars{margin-bottom:28px}
+.pillars.themes li a{display:flex;flex-direction:column;text-decoration:none;color:inherit;height:100%}
+.pillars.themes li a span{font:400 15px/1.5 var(--body);text-transform:none;letter-spacing:0;color:var(--st);margin-top:10px}
+.pillars.themes li a:hover b{color:var(--ds)}
