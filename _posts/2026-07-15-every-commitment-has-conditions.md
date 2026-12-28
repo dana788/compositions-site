@@ -5,8 +5,8 @@ category: Communications and Credibility
 readtime: 6 Min Read
 summary: A wellbeing initiative launches. Six months later, the workload never
   changed. A values statement goes out. Promotion decisions never did. The
-  pattern isn't insincerity — it's that every commitment carries requirements
-  the organization never actually agreed to.
+  pattern isn't insincerity. Every commitment carries requirements the
+  organization never actually agreed to.
 ---
 A company launches a wellbeing commitment. Extra mental health days. A manager training on recognizing burnout. A town hall where the CEO says, in front of the whole organization, that taking care of people isn't optional anymore.
 
@@ -27,7 +27,7 @@ The workload and expectations on managing it simply never changed.
 
 
 
-I've watched a version of this happen with values statements, change initiatives, employer promises, stakeholder commitments — different language, same shape. An organization agrees to something in good faith, communicates it well, and then discovers, slowly and expensively, that agreeing to it and being arranged to deliver it were two different things.
+I've watched a version of this happen with values statements, change initiatives, employer promises, stakeholder commitments: different language, same shape. An organization agrees to something in good faith, communicates it well, and then discovers, slowly and expensively, that agreeing to it and being arranged to deliver it were two different things.
 
 
 
@@ -47,7 +47,7 @@ A change initiative launches with genuine executive sponsorship. Compliance look
 
 
 
-A stakeholder commitment gets written into the strategy deck. The evidence required to prove it — the reporting, the measurement, the accountability — never gets built, because nobody owned that part.
+A stakeholder commitment gets written into the strategy deck. The evidence required to prove it (the reporting, the measurement, the accountability) never gets built, because nobody owned that part.
 
 
 
@@ -86,7 +86,7 @@ First, a commitment *carries* requirements. The moment an organization says "we 
 
 
 
-Second, a commitment *depends* on conditions that are not controlled by sincerity. A promise doesn't hold up because it was well written, because the CEO meant it, or because the launch event was well attended. It holds up — or doesn't — based on whether the organizational systems and structures surrounding the promise reinforce or quietly contradict it. Governance, incentives, decision rights, capacity, what gets rewarded and what gets tolerated: these were already there before the commitment was made, and they don't automatically rearrange themselves to support it.
+Second, a commitment *depends* on conditions that are not controlled by sincerity. A promise doesn't hold up because it was well written, because the CEO meant it, or because the launch event was well attended. It holds up, or doesn't, based on whether the organizational systems and structures surrounding the promise reinforce or quietly contradict it. Governance, incentives, decision rights, capacity, what gets rewarded and what gets tolerated: these were already there before the commitment was made, and they don't automatically rearrange themselves to support it.
 
 
 
@@ -96,12 +96,12 @@ There is something worth sitting with:
 
 
 
-**A commitment can be sincere and still be structurally unsupported.**
+**A commitment can be sincere and still lack the conditions to hold.**
 
 
 
 
-That means it’s not a communications problem. Better language won't fix it, because the language was never what was missing. It's not a leadership-character problem either — most of the leaders I've watched go through this cared. It's a question of whether the organization did the quieter, less visible work of arranging itself to make the promise true.
+That means it’s not a communications problem. Better language won't fix it, because the language was never what was missing. It's not a leadership-character problem either. Most of the leaders I've watched go through this cared. It's a question of whether the organization did the quieter, less visible work of arranging itself to make the promise true.
 
 
 
@@ -111,7 +111,7 @@ That means it’s not a communications problem. Better language won't fix it, be
 
 
 
-This doesn’t mean every instance of low trust or slow adoption is structural. Sometimes a message really is unclear. Sometimes an initiative really was poorly timed. The useful move isn't to assume a structural cause every time something doesn't land — it's to notice when the same shape keeps repeating across commitments that otherwise look unrelated, and to ask what they might share.
+This doesn’t mean every instance of low trust or slow adoption comes from the conditions. Sometimes a message really is unclear. Sometimes an initiative really was poorly timed. The useful move isn't to assume the conditions are the cause every time something doesn't land. It's to notice when the same shape keeps repeating across commitments that otherwise look unrelated, and to ask what they might share.
 
 
 
@@ -131,12 +131,12 @@ That's worth knowing, because it changes what you fix. You don't need a better w
 
 
 
-The cost of this gap rarely shows up on the budget line connected to the commitment. It shows up as attrition on the people team's dashboard, adoption metrics that flatten after ninety days on the transformation office's report, and stakeholder skepticism that lands, eventually, on whoever wrote the public claim. Three different teams, three different numbers, one shared and mostly invisible cause: the organization made a promise it never structurally arranged itself to keep.
+The cost of this gap rarely shows up on the budget line connected to the commitment. It shows up as attrition on the people team's dashboard, adoption metrics that flatten after ninety days on the transformation office's report, and stakeholder skepticism that lands, eventually, on whoever wrote the public claim. Three different teams, three different numbers, one shared and mostly invisible cause: the organization made a promise it never arranged itself to keep.
 
 
 
 
-Leadership ends up paying for the commitment twice — once to launch it, and again in the slow erosion of belief every time it doesn't hold.
+Leadership ends up paying for the commitment twice: once to launch it, and again in the slow erosion of belief every time it doesn't hold.
 
 
 
@@ -151,7 +151,7 @@ Regardless of the visible concern, it always goes back to the same governing que
 
 
 
-Before the next culture relaunch, before the next transformation communications plan, before the next public commitment goes into a strategy deck — it is worth pausing on something less comfortable than how you should craft a stronger message.
+Before the next culture relaunch, before the next transformation communications plan, before the next public commitment goes into a strategy deck, it is worth pausing on something less comfortable than how you should craft a stronger message.
 
 
 
