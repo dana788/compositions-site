@@ -609,5 +609,9 @@ h2.label{font-size:12px;margin-bottom:22px}
 .pillars.themes li span{color:var(--st)}
 @media(max-width:1000px){.pillars.themes{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.pillars.themes{grid-template-columns:1fr}}
-.ideas-line{max-width:46em;margin:12px 0 0;color:var(--st);font-size:16px}
-.ideas-line a{color:var(--ds);font-weight:500;text-underline-offset:3px}
+.home-q{margin-top:72px}
+.home-q .label{margin-bottom:18px}
+.home-q .pillars{margin-bottom:28px}
+.pillars.themes li a{display:flex;flex-direction:column;text-decoration:none;color:inherit;height:100%}
+.pillars.themes li a span{font:400 15px/1.5 var(--body);text-transform:none;letter-spacing:0;color:var(--st);margin-top:10px}
+.pillars.themes li a:hover b{color:var(--ds)}

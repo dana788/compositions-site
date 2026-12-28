@@ -89,7 +89,7 @@ section{position:relative}
 .portrait{position:relative;justify-self:end;width:100%;max-width:470px}
 .portrait::before{content:"";position:absolute;left:-24px;top:24px;width:100%;height:100%;background:var(--li)}
 .portrait::after{content:"";position:absolute;left:-24px;bottom:-24px;width:34%;height:6px;background:var(--ds)}
-.portrait img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1)}
+.portrait img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1);opacity:.86}
 
 /* Facts */
 .facts{border-top:2px solid var(--dc)}
@@ -174,6 +174,8 @@ section{position:relative}
 .cred li b{display:block;font-weight:600;color:var(--dc)}
 .cred li span{color:var(--st);font-size:13.5px}
 .more{margin:28px 0 0}
+.contact a.firm{text-decoration:none;color:inherit;font-weight:600;transition:color .3s}
+.contact a.firm:hover,.contact a.firm:focus-visible{color:var(--lg)}
 .exp .more a{color:var(--lg)}
 
 /* Contact */
@@ -320,23 +322,23 @@ footer .mark svg{width:22px;height:auto}
     </div>
 
     <div class="role rise">
-      <div><h3>Strategic Communications Advisor</h3><div class="org">Compositions, Kansas City, Missouri</div><span class="yr">October 2025–Present</span></div>
+      <div><h3>Strategic Communications Advisor</h3><div class="org">Compositions</div></div>
       <ul><li>Advise organizational leaders on communications strategy, priorities, stakeholder needs, and what organizational complexity means for communication and implementation.</li></ul>
     </div>
     <div class="role rise">
-      <div><h3>Global Director, Impact &amp; Culture</h3><div class="org">MMGY Global, Kansas City, Missouri</div><span class="yr">April 2024–September 2025</span></div>
+      <div><h3>Global Director, Impact &amp; Culture</h3><div class="org">MMGY Global</div></div>
       <ul><li>Developed an executive communications and issues-governance framework, adopted as organizational policy, and designed and delivered a global leadership learning intensive on it for the C-suite and Managing Directors.</li><li>Directed strategic and internal communications for organizational change, culture integration, leadership development, rebranding and employee engagement across 15 offices in six countries.</li></ul>
     </div>
     <div class="role rise">
-      <div><h3>Health &amp; Impact Communications Strategist</h3><div class="org">Consulting Practice</div><span class="yr">July 2022–April 2024</span></div>
+      <div><h3>Health &amp; Impact Communications Strategist</h3><div class="org">Consulting Practice</div></div>
       <ul><li>Developed communications strategies, executive messaging and learning solutions for healthcare, nonprofit and professional services clients, including a modular instructor-led learning system.</li></ul>
     </div>
     <div class="role rise">
-      <div><h3>Strategic &amp; Health Communications, Progressive Leadership Roles</h3><div class="org">Blue Cross and Blue Shield of Kansas City</div><span class="yr">June 2017–July 2022</span></div>
+      <div><h3>Strategic &amp; Health Communications, Progressive Leadership Roles</h3><div class="org">Blue Cross and Blue Shield of Kansas City</div></div>
       <ul><li>As Lead, Health Equity Integration, developed enterprise strategy, communications architecture, governance and stakeholder education connecting the commitment to care quality, value-based care and member experience.</li></ul>
     </div>
     <div class="role rise">
-      <div><h3>Brand Communications Strategist &amp; Consultant</h3><div class="org">Consulting Practice</div><span class="yr">June 2012–July 2020</span></div>
+      <div><h3>Brand Communications Strategist &amp; Consultant</h3><div class="org">Consulting Practice</div></div>
       <ul><li>Developed brand identities, positioning, messaging architecture and executive content for nonprofit, healthcare, professional services and purpose-driven organizations.</li></ul>
     </div>
     <p class="more rise"><a class="tl" href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">Full experience on LinkedIn <span class="ar" aria-hidden="true">&rarr;</span></a></p>
@@ -447,7 +449,7 @@ footer .mark svg{width:22px;height:auto}
       <span class="label">Contact</span>
       <h2 class="h2 rise">Let's talk.</h2>
       <hr class="hair">
-      <p class="rise d1">I lead <a href="https://compositionsadvisory.com/">Compositions</a>, a strategic communications firm for executives and People leaders facing consequential change, and I speak and write on communicating decisions and commitments. Tell me what is ahead, and we can decide together where I can be most useful.</p>
+      <p class="rise d1">I lead <a class="firm" href="https://compositionsadvisory.com/">Compositions</a>, a strategic communications firm for executives and People leaders facing consequential change. I also speak and write about communicating decisions and commitments. Tell me what's ahead, and we'll talk through what it will take to reach your objectives.</p>
       <div class="direct rise d2"><b>LinkedIn</b><a class="tl" href="https://www.linkedin.com/in/danamiddletonkc" rel="noopener">Connect with Me</a><b>Availability</b><span>Based in Kansas City. Working with clients virtually and in person.</span></div>
     </div>
     <form class="form rise" name="dana-contact" method="POST" data-netlify="true" netlify-honeypot="website" action="thanks.html">
