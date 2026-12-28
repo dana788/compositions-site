@@ -609,3 +609,5 @@ h2.label{font-size:12px;margin-bottom:22px}
 .pillars.themes li span{color:var(--st)}
 @media(max-width:1000px){.pillars.themes{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.pillars.themes{grid-template-columns:1fr}}
+.ideas-line{max-width:46em;margin:12px 0 0;color:var(--st);font-size:16px}
+.ideas-line a{color:var(--ds);font-weight:500;text-underline-offset:3px}
